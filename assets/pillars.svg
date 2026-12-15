@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Three pillars: Energy Systems, AI &amp; Agents, Mathematics Education</title>
+  <desc id="desc">Three dark cards summarising energy, artificial intelligence and mathematics education work.</desc>
+
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0D11"/>
+      <stop offset="1" stop-color="#0F151C"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111923"/>
+      <stop offset="1" stop-color="#0C1117"/>
+    </linearGradient>
+    <linearGradient id="topOrange" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E8803F"/>
+      <stop offset="1" stop-color="#E8803F" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="topBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3FA7E8"/>
+      <stop offset="1" stop-color="#3FA7E8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="topWhite" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D7E0E8"/>
+      <stop offset="1" stop-color="#D7E0E8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gO" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E8803F" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#E8803F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3FA7E8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3FA7E8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gW" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F2F6FA" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#F2F6FA" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid2" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+    <style>
+      .card-title { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 0.4px; }
+      .card-body { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-weight: 400; font-size: 14px; fill: #A7B3BF; }
+      .card-micro { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-weight: 600; font-size: 9px; letter-spacing: 3px; fill: #6F7C89; }
+      .icon-pulse { animation: iconPulse 4s ease-in-out infinite; transform-origin: center; }
+      .icon-pulse-b { animation: iconPulse 4s ease-in-out infinite 1.3s; transform-origin: center; }
+      .icon-pulse-c { animation: iconPulse 4s ease-in-out infinite 2.6s; transform-origin: center; }
+      @keyframes iconPulse {
+        0%, 100% { opacity: 0.75; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#bg2)"/>
+  <rect width="1200" height="340" fill="url(#grid2)"/>
+
+  <!-- Card 01: Energy Systems -->
+  <g transform="translate(40 24)">
+    <rect width="360" height="292" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <rect x="1" y="1" width="200" height="2" rx="1" fill="url(#topOrange)"/>
+    <ellipse cx="180" cy="90" rx="135" ry="80" fill="url(#gO)"/>
+    <text x="26" y="34" class="card-micro">01 / ENERGY</text>
+    <g transform="translate(180 96)" class="icon-pulse">
+      <circle r="42" fill="#0A0D11" fill-opacity="0.6" stroke="#E8803F" stroke-opacity="0.35" stroke-width="1.2"/>
+      <path d="M 6 -25 L -14 3 L -1 3 L -7 25 L 15 -5 L 2 -5 Z" fill="#E8803F"/>
+    </g>
+    <text x="180" y="176" text-anchor="middle" class="card-title" fill="#F2F6FA">Energy Systems</text>
+    <line x1="150" y1="194" x2="210" y2="194" stroke="#E8803F" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="180" y="222" text-anchor="middle" class="card-body">Hydrogen, power systems and</text>
+    <text x="180" y="243" text-anchor="middle" class="card-body">critical infrastructure</text>
+    <text x="180" y="264" text-anchor="middle" class="card-body">resilience.</text>
+  </g>
+
+  <!-- Card 02: AI & Agents -->
+  <g transform="translate(420 24)">
+    <rect width="360" height="292" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <rect x="1" y="1" width="200" height="2" rx="1" fill="url(#topBlue)"/>
+    <ellipse cx="180" cy="90" rx="135" ry="80" fill="url(#gB)"/>
+    <text x="26" y="34" class="card-micro">02 / AI</text>
+    <g transform="translate(180 96)">
+      <circle r="42" fill="#0A0D11" fill-opacity="0.6" stroke="#3FA7E8" stroke-opacity="0.35" stroke-width="1.2"/>
+      <g stroke="#3FA7E8" stroke-opacity="0.5" stroke-width="1.3">
+        <line x1="-22" y1="-10" x2="0" y2="-20"/>
+        <line x1="-22" y1="-10" x2="0" y2="8"/>
+        <line x1="-22" y1="16" x2="0" y2="-20"/>
+        <line x1="-22" y1="16" x2="0" y2="8"/>
+        <line x1="0" y1="-20" x2="22" y2="2"/>
+        <line x1="0" y1="8" x2="22" y2="2"/>
+      </g>
+      <g fill="#3FA7E8">
+        <circle cx="-22" cy="-10" r="4.5" class="icon-pulse"/>
+        <circle cx="-22" cy="16" r="4.5" class="icon-pulse-b"/>
+        <circle cx="0" cy="-20" r="4.5" class="icon-pulse-c"/>
+        <circle cx="0" cy="8" r="4.5" class="icon-pulse"/>
+      </g>
+      <circle cx="22" cy="2" r="5" fill="#E8803F" class="icon-pulse-b"/>
+    </g>
+    <text x="180" y="176" text-anchor="middle" class="card-title" fill="#F2F6FA">AI &amp; Agents</text>
+    <line x1="150" y1="194" x2="210" y2="194" stroke="#3FA7E8" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="180" y="222" text-anchor="middle" class="card-body">AI-assisted development,</text>
+    <text x="180" y="243" text-anchor="middle" class="card-body">agent experiments and</text>
+    <text x="180" y="264" text-anchor="middle" class="card-body">coaching tools.</text>
+  </g>
+
+  <!-- Card 03: Mathematics Education -->
+  <g transform="translate(800 24)">
+    <rect width="360" height="292" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
+    <rect x="1" y="1" width="200" height="2" rx="1" fill="url(#topWhite)"/>
+    <ellipse cx="180" cy="90" rx="135" ry="80" fill="url(#gW)"/>
+    <text x="26" y="34" class="card-micro">03 / MATHEMATICS</text>
+    <g transform="translate(180 96)" class="icon-pulse-c">
+      <circle r="42" fill="#0A0D11" fill-opacity="0.6" stroke="#F2F6FA" stroke-opacity="0.3" stroke-width="1.2"/>
+      <path d="M -22 18 L 0 -24 L 22 18 Z" fill="none" stroke="#F2F6FA" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="0" cy="4" r="7" fill="none" stroke="#3FA7E8" stroke-width="1.8"/>
+      <line x1="0" y1="4" x2="14" y2="-8" stroke="#E8803F" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="0" cy="4" r="1.8" fill="#E8803F"/>
+    </g>
+    <text x="180" y="176" text-anchor="middle" class="card-title" fill="#F2F6FA">Mathematics Education</text>
+    <line x1="150" y1="194" x2="210" y2="194" stroke="#F2F6FA" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="180" y="222" text-anchor="middle" class="card-body">Founder of Matematiğin Denizi —</text>
+    <text x="180" y="243" text-anchor="middle" class="card-body">digital content, online lessons</text>
+    <text x="180" y="264" text-anchor="middle" class="card-body">and mentoring.</text>
+  </g>
+</svg>

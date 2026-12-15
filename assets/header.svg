@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Kürşat Deniz — Energy · AI · Mathematics</title>
+  <desc id="desc">Animated banner with a power waveform, neural network nodes and a hydrogen molecule on a dark background.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0D11"/>
+      <stop offset="1" stop-color="#10161E"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F2F6FA"/>
+      <stop offset="0.62" stop-color="#F2F6FA"/>
+      <stop offset="1" stop-color="#E8803F"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3FA7E8" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#3FA7E8"/>
+      <stop offset="0.62" stop-color="#3FA7E8"/>
+      <stop offset="0.86" stop-color="#E8803F"/>
+      <stop offset="1" stop-color="#E8803F" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowOrange" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E8803F" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#E8803F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3FA7E8" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#3FA7E8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+    <style>
+      .name { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-weight: 700; letter-spacing: 1px; }
+      .tagline { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-weight: 500; letter-spacing: 4.5px; }
+      .micro { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-weight: 500; letter-spacing: 3.5px; }
+      .atom-label { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-weight: 700; font-size: 13px; }
+      .wave-flow { stroke-dasharray: 90 150; animation: waveFlow 7s linear infinite; }
+      .wave-flow-slow { stroke-dasharray: 36 264; animation: waveFlow 11s linear infinite; }
+      .node { animation: pulse 3.6s ease-in-out infinite; }
+      .node-b { animation: pulse 3.6s ease-in-out infinite 1.2s; }
+      .node-c { animation: pulse 3.6s ease-in-out infinite 2.4s; }
+      .molecule { animation: sway 9s ease-in-out infinite; transform-origin: 0 0; }
+      .sub { animation: fade 6s ease-in-out infinite; }
+      @keyframes waveFlow {
+        to { stroke-dashoffset: -240; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+      @keyframes sway {
+        0%, 100% { transform: rotate(-7deg); }
+        50% { transform: rotate(7deg); }
+      }
+      @keyframes fade {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 0.85; }
+      }
+    </style>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1200" height="2" fill="#E8803F" opacity="0.55"/>
+  <rect x="0" y="298" width="1200" height="2" fill="#3FA7E8" opacity="0.35"/>
+
+  <!-- ambient glows -->
+  <ellipse cx="128" cy="128" rx="150" ry="110" fill="url(#glowBlue)"/>
+  <ellipse cx="1080" cy="128" rx="170" ry="115" fill="url(#glowOrange)"/>
+
+  <!-- hydrogen molecule (H2) -->
+  <g transform="translate(128 128)">
+    <g class="molecule">
+    <ellipse cx="0" cy="0" rx="64" ry="28" fill="none" stroke="#3FA7E8" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 5"/>
+    <line x1="-22" y1="0" x2="22" y2="0" stroke="#E8803F" stroke-width="3" stroke-linecap="round" filter="url(#softGlow)">
+      <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="4.5s" repeatCount="indefinite"/>
+    </line>
+    <line x1="-22" y1="-5" x2="22" y2="-5" stroke="#3FA7E8" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="-22" cy="0" r="15" fill="#0F1720" stroke="#3FA7E8" stroke-width="2"/>
+    <circle cx="22" cy="0" r="15" fill="#0F1720" stroke="#3FA7E8" stroke-width="2"/>
+    <text x="-22" y="4.5" text-anchor="middle" fill="#EAF3FA" class="atom-label">H</text>
+    <text x="22" y="4.5" text-anchor="middle" fill="#EAF3FA" class="atom-label">H</text>
+    <text x="0" y="48" text-anchor="middle" fill="#7F8C99" class="micro" font-size="9" letter-spacing="2.5">HYDROGEN</text>
+    </g>
+  </g>
+
+  <!-- neural network -->
+  <g opacity="0.9">
+    <g stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1">
+      <line x1="1010" y1="100" x2="1075" y2="85"/>
+      <line x1="1010" y1="100" x2="1075" y2="115"/>
+      <line x1="1010" y1="100" x2="1075" y2="145"/>
+      <line x1="1010" y1="100" x2="1075" y2="175"/>
+      <line x1="1010" y1="130" x2="1075" y2="85"/>
+      <line x1="1010" y1="130" x2="1075" y2="115"/>
+      <line x1="1010" y1="130" x2="1075" y2="145"/>
+      <line x1="1010" y1="130" x2="1075" y2="175"/>
+      <line x1="1010" y1="160" x2="1075" y2="85"/>
+      <line x1="1010" y1="160" x2="1075" y2="115"/>
+      <line x1="1010" y1="160" x2="1075" y2="145"/>
+      <line x1="1010" y1="160" x2="1075" y2="175"/>
+      <line x1="1075" y1="85" x2="1140" y2="110"/>
+      <line x1="1075" y1="85" x2="1140" y2="150"/>
+      <line x1="1075" y1="115" x2="1140" y2="110"/>
+      <line x1="1075" y1="115" x2="1140" y2="150"/>
+      <line x1="1075" y1="145" x2="1140" y2="110"/>
+      <line x1="1075" y1="145" x2="1140" y2="150"/>
+      <line x1="1075" y1="175" x2="1140" y2="110"/>
+      <line x1="1075" y1="175" x2="1140" y2="150"/>
+    </g>
+    <!-- animated signal edges -->
+    <g stroke="#E8803F" stroke-width="1.4" stroke-opacity="0.75" stroke-dasharray="5 26">
+      <line x1="1010" y1="100" x2="1075" y2="115">
+        <animate attributeName="stroke-dashoffset" from="0" to="-31" dur="2.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="1010" y1="160" x2="1075" y2="145">
+        <animate attributeName="stroke-dashoffset" from="0" to="-31" dur="2.8s" repeatCount="indefinite"/>
+      </line>
+      <line x1="1075" y1="115" x2="1140" y2="150">
+        <animate attributeName="stroke-dashoffset" from="0" to="-31" dur="2.5s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <g stroke="#3FA7E8" stroke-width="1.4" stroke-opacity="0.7" stroke-dasharray="4 27">
+      <line x1="1010" y1="130" x2="1075" y2="145">
+        <animate attributeName="stroke-dashoffset" from="0" to="-31" dur="3s" repeatCount="indefinite"/>
+      </line>
+      <line x1="1075" y1="145" x2="1140" y2="110">
+        <animate attributeName="stroke-dashoffset" from="0" to="-31" dur="2.4s" repeatCount="indefinite"/>
+      </line>
+    </g>
+    <!-- input layer -->
+    <g fill="#3FA7E8" filter="url(#softGlow)">
+      <circle cx="1010" cy="100" r="4.5" class="node"/>
+      <circle cx="1010" cy="130" r="4.5" class="node-b"/>
+      <circle cx="1010" cy="160" r="4.5" class="node-c"/>
+    </g>
+    <!-- hidden layer -->
+    <g fill="#E8803F" filter="url(#softGlow)">
+      <circle cx="1075" cy="85" r="4" class="node-b"/>
+      <circle cx="1075" cy="115" r="4" class="node"/>
+      <circle cx="1075" cy="145" r="4" class="node-c"/>
+      <circle cx="1075" cy="175" r="4" class="node-b"/>
+    </g>
+    <!-- output layer -->
+    <g fill="#F2F6FA" filter="url(#softGlow)">
+      <circle cx="1140" cy="110" r="5" class="node"/>
+      <circle cx="1140" cy="150" r="5" class="node-c"/>
+    </g>
+    <text x="1075" y="222" text-anchor="middle" fill="#7F8C99" class="micro" font-size="9" letter-spacing="2.5">NEURAL NETS</text>
+  </g>
+
+  <!-- main typography -->
+  <g text-anchor="middle">
+    <text x="600" y="142" font-size="68" fill="url(#nameGrad)" class="name">Kürşat Deniz</text>
+    <text x="600" y="187" font-size="17" class="tagline">
+      <tspan fill="#E8803F">ENERGY</tspan>
+      <tspan fill="#6F7C89"> · </tspan>
+      <tspan fill="#3FA7E8">AI</tspan>
+      <tspan fill="#6F7C89"> · </tspan>
+      <tspan fill="#D7E0E8">MATHEMATICS</tspan>
+    </text>
+    <text x="600" y="220" font-size="10" fill="#9AA4B2" class="micro">ELECTRICAL ENGINEER · M.SC. STRATEGOS · GENOVA</text>
+  </g>
+
+  <!-- power waveform -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M -20 250 C 0 274 20 274 40 250 C 60 226 80 226 100 250 C 120 274 140 274 160 250 C 180 226 200 226 220 250 C 240 274 260 274 280 250 C 300 226 320 226 340 250 C 360 274 380 274 400 250 C 420 226 440 226 460 250 C 480 274 500 274 520 250 C 540 226 560 226 580 250 C 600 274 620 274 640 250 C 660 226 680 226 700 250 C 720 274 740 274 760 250 C 780 226 800 226 820 250 C 840 274 860 274 880 250 C 900 226 920 226 940 250 C 960 274 980 274 1000 250 C 1020 226 1040 226 1060 250 C 1080 274 1100 274 1120 250 C 1140 226 1160 226 1180 250 C 1200 274 1220 274 1240 250" stroke="#3FA7E8" stroke-opacity="0.16" stroke-width="1.4"/>
+    <path d="M -20 250 C 0 274 20 274 40 250 C 60 226 80 226 100 250 C 120 274 140 274 160 250 C 180 226 200 226 220 250 C 240 274 260 274 280 250 C 300 226 320 226 340 250 C 360 274 380 274 400 250 C 420 226 440 226 460 250 C 480 274 500 274 520 250 C 540 226 560 226 580 250 C 600 274 620 274 640 250 C 660 226 680 226 700 250 C 720 274 740 274 760 250 C 780 226 800 226 820 250 C 840 274 860 274 880 250 C 900 226 920 226 940 250 C 960 274 980 274 1000 250 C 1020 226 1040 226 1060 250 C 1080 274 1100 274 1120 250 C 1140 226 1160 226 1180 250 C 1200 274 1220 274 1240 250" stroke="url(#waveGrad)" stroke-width="2.2" filter="url(#softGlow)"/>
+    <path d="M -20 250 C 0 274 20 274 40 250 C 60 226 80 226 100 250 C 120 274 140 274 160 250 C 180 226 200 226 220 250 C 240 274 260 274 280 250 C 300 226 320 226 340 250 C 360 274 380 274 400 250 C 420 226 440 226 460 250 C 480 274 500 274 520 250 C 540 226 560 226 580 250 C 600 274 620 274 640 250 C 660 226 680 226 700 250 C 720 274 740 274 760 250 C 780 226 800 226 820 250 C 840 274 860 274 880 250 C 900 226 920 226 940 250 C 960 274 980 274 1000 250 C 1020 226 1040 226 1060 250 C 1080 274 1100 274 1120 250 C 1140 226 1160 226 1180 250 C 1200 274 1220 274 1240 250" stroke="#3FA7E8" stroke-opacity="0.8" stroke-width="1.1" class="wave-flow-slow"/>
+    <path d="M -20 250 C 0 274 20 274 40 250 C 60 226 80 226 100 250 C 120 274 140 274 160 250 C 180 226 200 226 220 250 C 240 274 260 274 280 250 C 300 226 320 226 340 250 C 360 274 380 274 400 250 C 420 226 440 226 460 250 C 480 274 500 274 520 250 C 540 226 560 226 580 250 C 600 274 620 274 640 250 C 660 226 680 226 700 250 C 720 274 740 274 760 250 C 780 226 800 226 820 250 C 840 274 860 274 880 250 C 900 226 920 226 940 250 C 960 274 980 274 1000 250 C 1020 226 1040 226 1060 250 C 1080 274 1100 274 1120 250 C 1140 226 1160 226 1180 250 C 1200 274 1220 274 1240 250" stroke="#E8803F" stroke-opacity="0.85" stroke-width="1.2" class="wave-flow"/>
+  </g>
+</svg>

@@ -1,119 +1,127 @@
-
-<h1 align="center">Hi, I'm Kursat Deniz 👋</h1>
-
-<h3 align="center">
-Electrical Engineer | M.Sc. Student at the University of Genoa
-</h3>
+<p align="center">
+  <img src="assets/header.svg" alt="Kürşat Deniz — Energy · AI · Mathematics" width="100%" />
+</p>
 
 <p align="center">
-  <a href="https://kursatdeniz.me">Personal Website</a> •
-  <a href="https://www.linkedin.com/in/kursat-deniz34">LinkedIn</a> •
-  <a href="mailto:kursatdeniz034@gmail.com">Email</a>
+  <b>I build at the intersection of energy systems, AI and mathematics education</b> — turning engineering depth into tools people actually use.
+</p>
+
+<p align="center">
+  <a href="https://kursatdeniz.me"><img src="https://img.shields.io/badge/Website-kursatdeniz.me-E8803F?style=flat-square&logo=googlechrome&logoColor=0A0D11" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/kursat-deniz34"><img src="https://img.shields.io/badge/LinkedIn-kursat--deniz34-3FA7E8?style=flat-square&logo=linkedin&logoColor=0A0D11" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Genova-Italy-0A0D11?style=flat-square&logo=googlemaps&logoColor=E8803F" alt="Genova, Italy" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## What I work on
 
-I am an Electrical Engineer graduated from Istanbul Technical University (ITU), currently pursuing my Master's degree in **Engineering Technology for Strategy and Security (STRATEGOS)** at the University of Genoa, Italy.
+<p align="center">
+  <img src="assets/pillars.svg" alt="Energy Systems, AI and Agents, Mathematics Education" width="100%" />
+</p>
 
-My academic and professional journey combines electrical engineering, industrial experience, strategic decision-making and digital innovation.
+### ⚡ Energy systems
+Power systems, hydrogen and critical infrastructure resilience — from fuel-cell and electrolyser fundamentals to grid reliability. My B.Sc. graduation project at Istanbul Technical University explored **electricity generation from hydrogen energy**, a thread I am continuing through my current studies.
 
-I have gained industry experience at Siemens, Schneider Electric and Eczacıbaşı, working across electrical engineering, strategic procurement, quality processes and digital transformation.
+### 🤖 AI
+I build with AI rather than only talk about it: AI-assisted development, hands-on experiments building agents (**Agent Factory**, in progress) and practical tools such as a Python daily English speaking coach.
 
-Beyond traditional engineering, I enjoy building digital products, exploring artificial intelligence and developing technology-driven solutions.
+### 📐 Mathematics education
+Founder of **Matematiğin Denizi**, an independent mathematics education brand delivering digital content, online lessons and mentoring. I care about clear reasoning and making difficult ideas approachable.
 
-My long-term ambition is to contribute to impactful international research and engineering projects and pursue a Ph.D. in the future.
+---
 
-## 🎓 Education
+## Built & shipped
 
-- **M.Sc. in Engineering Technology for Strategy and Security (STRATEGOS)**  
-  University of Genoa, Italy | 2025 – 2027
+| Product | What it does | Stack / focus | Live |
+| --- | --- | --- | --- |
+| **YKS Tercih Yap** | Data-driven university preference and multi-criteria decision-support platform for Turkish university admissions | Next.js · TypeScript · Supabase | [ykstercihyap.com](https://ykstercihyap.com) |
+| **Matematiğin Denizi** | Independent mathematics education platform: digital content, online lessons and mentoring | Mathematics education | [matematikdenizi.com](https://matematikdenizi.com) |
+| **YouNG – You New Generation** | Non-profit supporting students and graduates through career simulations and education programmes | Career simulation · education | [younewgeneration.com](https://younewgeneration.com) |
+| **İtalyanca Hocam** | Italian-learning platform for Turkish speakers | PostgreSQL · Supabase | Live (no public link) |
+| **Agent Factory** | Experiments in building AI agents | AI agents | In progress · private |
+| **Daily English Speaking Coach** | Python AI conversation coach for daily speaking practice | Python · AI | Private |
 
-- **B.Sc. in Electrical Engineering**  
-  Istanbul Technical University, Türkiye | 2018 – 2025
+---
 
-- **Undergraduate Graduation Project:**  
-  Electricity Generation from Hydrogen Energy
+## Now
 
-## 💼 Professional Experience
+- **M.Sc. student** in Engineering Technology for Strategy and Security (**STRATEGOS**) at the University of Genoa, Italy (2025–2027), based in Genova.
+- Exploring research questions around **hydrogen** and **critical infrastructure resilience**, with the aim of contributing to international research and pursuing a **Ph.D.**
+- Running **Agent Factory** experiments and shipping AI-assisted tools and mathematics education products.
 
-- **Siemens** — Working Student  
-  Strategic Purchasing & Electrical Engineering | 2022 – 2024
+---
 
-- **Eczacıbaşı Group** — Digital Transformation Intern | 2021 – 2022
+## Toolbox
 
-- **Schneider Electric** — Customer Satisfaction & Quality Intern | 2021
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,ts,js,html,css,nextjs,supabase,postgres,arduino,cloudflare,matlab,git,github,vscode&theme=dark&perline=15" alt="Python, C, TypeScript, JavaScript, HTML, CSS, Next.js, Supabase, PostgreSQL, Arduino, Cloudflare, MATLAB, Git, GitHub, VS Code" />
+</p>
 
-- **Kastamonu Entegre** — Production Intern | 2021
+- **Electrical & simulation:** Electrical power systems · ELCAD · AUCOPLAN · NxTools · MATLAB · mathematical modelling & simulation
+- **Software & data:** Python · C · TypeScript · JavaScript · HTML/CSS · Next.js · Supabase/PostgreSQL · Arduino · Cloudflare
+- **AI & strategy:** AI-assisted development · strategic purchasing · ISO 9001 · digital transformation
 
-## 🛠️ Technical Skills
+---
 
-**Engineering & Simulation**
-- Electrical Power Systems
-- ELCAD, AUCOPLAN, NxTools
-- MATLAB
-- Mathematical Modelling & Simulation
+## Experience & education
 
-**Programming & Digital Technologies**
-- Python, C
-- HTML, CSS, JavaScript
-- Arduino
-- Cloudflare
-- AI-assisted Development
+| Years | Role / programme | Organisation |
+| --- | --- | --- |
+| 2025 – 2027 | M.Sc. Engineering Technology for Strategy and Security (STRATEGOS) | University of Genoa, Italy |
+| 2022 – 2024 | Working Student — Strategic Purchasing & Electrical Engineering | Siemens |
+| 2021 – 2022 | Digital Transformation Intern | Eczacıbaşı Group |
+| 2021 | Customer Satisfaction & Quality Intern | Schneider Electric |
+| 2021 | Production Intern | Kastamonu Entegre |
+| 2018 – 2025 | B.Sc. Electrical Engineering | Istanbul Technical University |
 
-**Strategy & Management**
-- Strategic Purchasing
-- Strategic Planning
-- Digital Transformation
-- ISO 9001
+**B.Sc. graduation project:** Electricity Generation from Hydrogen Energy.
 
-## 🚀 Selected Projects
+---
 
-### YKS Tercih Yap
-A multi-criteria decision-support platform designed to help students evaluate and rank university programmes.
+## Beyond engineering
 
-🔗 https://ykstercihyap.com
+- Former competitive volleyball player.
+- Passionate about teaching and mentoring.
+- Interested in international research collaboration.
 
-### Matematiğin Denizi
-An independent mathematics education brand combining digital content, online education and student mentoring.
+---
 
-🔗 https://matematikdenizi.com
+## 📐 Problem of the week
 
-### You New Generation (YouNG)
-A non-profit initiative supporting students and graduates through career simulation and educational programmes.
+One short engineering-flavoured problem, rotated every Monday across energy, AI and mathematics.
 
-🔗 https://younewgeneration.com
+<!-- POTW:START -->
+### Choosing a committee
 
-### Hydrogen Energy for Electricity Generation
-My undergraduate engineering project exploring hydrogen-based electricity generation.
+📐 **Mathematics** · Problem #51
 
-## 🔬 Research Interests
+How many different 3-person committees can be formed from a group of 7 people?
 
-- Energy Systems & Hydrogen Technologies
-- Artificial Intelligence & Computational Intelligence
-- Mathematical Modelling & Simulation
-- Optimization & Strategic Decision-Making
-- Digital Transformation & Intelligent Systems
-- Critical Infrastructure Resilience
+<details>
+<summary>📐 Hint &amp; answer</summary>
 
-## 🌍 Beyond Engineering
+**Hint:** Order does not matter; use $\binom{7}{3}$.
 
-- 🌐 Interested in international research and collaboration.
-- ✈️ Curious about different cultures and global perspectives.
-- 🏐 Former competitive volleyball player.
-- 📚 Passionate about teaching, mentoring and lifelong learning.
+**Answer:** $\binom{7}{3} = \frac{7 \times 6 \times 5}{3 \times 2 \times 1} = \mathbf{35}$.
 
-## 📫 Let's Connect
+</details>
+<!-- POTW:END -->
 
-I am always interested in connecting with researchers, engineers, academics and technology enthusiasts.
+---
 
-- Website: https://kursatdeniz.me
-- LinkedIn: https://www.linkedin.com/in/kursat-deniz34
-- Email: kursatdeniz034@gmail.com
+## Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kursat6155/Kursat6155/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kursat6155/Kursat6155/output/snake.svg" />
+    <img src="https://raw.githubusercontent.com/Kursat6155/Kursat6155/output/snake-dark.svg" alt="Contribution snake" width="100%" />
+  </picture>
+</p>
 
 ---
 
 <p align="center">
-  <i>Building knowledge, developing technology and creating solutions with global impact.</i>
+  <sub><i>Build carefully. Explain clearly. Keep learning.</i></sub>
 </p>
