@@ -44,6 +44,33 @@ Founder of **Matematiğin Denizi**, an independent mathematics education brand d
 
 ---
 
+## Open source
+
+<table>
+  <tr>
+    <td valign="top" width="33%">
+      <a href="https://github.com/Kursat6155/hydrogen-power-model"><b>hydrogen-power-model</b></a><br/>
+      Transparent Python model of electricity from hydrogen: electrolyser, storage, PEM fuel cell, round-trip efficiency and LCOH. Inspired by my ITU graduation project.<br/>
+      <a href="https://github.com/Kursat6155/hydrogen-power-model/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/hydrogen-power-model/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <img src="https://img.shields.io/github/v/release/Kursat6155/hydrogen-power-model?color=E8803F" alt="Latest release" />
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://github.com/Kursat6155/mcda-university-admissions"><b>mcda-university-admissions</b></a><br/>
+      Open MCDA toolkit (weighted sum, AHP, TOPSIS, sensitivity) — the method behind YKS Tercih Yap, opened up.<br/>
+      <a href="https://github.com/Kursat6155/mcda-university-admissions/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/mcda-university-admissions/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <img src="https://img.shields.io/github/v/release/Kursat6155/mcda-university-admissions?color=E8803F" alt="Latest release" />
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://github.com/Kursat6155/problem-of-the-week"><b>problem-of-the-week</b></a><br/>
+      Weekly engineering micro-problems with machine-checked solutions; archive at <a href="https://kursat6155.github.io/problem-of-the-week/">kursat6155.github.io/problem-of-the-week</a>.<br/>
+      <a href="https://github.com/Kursat6155/problem-of-the-week/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/problem-of-the-week/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <img src="https://img.shields.io/github/v/release/Kursat6155/problem-of-the-week?color=E8803F" alt="Latest release" />
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Now
 
 - **M.Sc. student** in Engineering Technology for Strategy and Security (**STRATEGOS**) at the University of Genoa, Italy (2025–2027), based in Genova.
@@ -90,6 +117,8 @@ Founder of **Matematiğin Denizi**, an independent mathematics education brand d
 ## 📐 Problem of the week
 
 One short engineering-flavoured problem, rotated every Monday across energy, AI and mathematics.
+
+Full archive and machine-checked solutions: [problem-of-the-week](https://github.com/Kursat6155/problem-of-the-week) · [browse online](https://kursat6155.github.io/problem-of-the-week/)
 
 <!-- POTW:START -->
 ### Choosing a committee
