@@ -67,6 +67,21 @@ Founder of **Matematiğin Denizi**, an independent mathematics education brand d
       <img src="https://img.shields.io/github/v/release/Kursat6155/problem-of-the-week?color=E8803F" alt="Latest release" />
     </td>
   </tr>
+  <tr>
+    <td valign="top" width="33%">
+      <a href="https://github.com/Kursat6155/power-systems-notebooks"><b>power-systems-notebooks</b></a><br/>
+      Newton–Raphson load flow, short circuit, economic dispatch and LOLE reliability from first principles; validated against pandapower on IEEE 9/14-bus.<br/>
+      <a href="https://github.com/Kursat6155/power-systems-notebooks/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/power-systems-notebooks/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <img src="https://img.shields.io/github/v/release/Kursat6155/power-systems-notebooks?color=E8803F" alt="Latest release" />
+    </td>
+    <td valign="top" width="33%">
+      <a href="https://github.com/Kursat6155/llm-engineering-eval"><b>llm-engineering-eval</b></a><br/>
+      Reproducible harness measuring how LLMs solve engineering problems, with dated, honest results.<br/>
+      <a href="https://github.com/Kursat6155/llm-engineering-eval/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/llm-engineering-eval/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <img src="https://img.shields.io/github/v/release/Kursat6155/llm-engineering-eval?color=E8803F" alt="Latest release" />
+    </td>
+    <td></td>
+  </tr>
 </table>
 
 ---
@@ -75,7 +90,7 @@ Founder of **Matematiğin Denizi**, an independent mathematics education brand d
 
 - **M.Sc. student** in Engineering Technology for Strategy and Security (**STRATEGOS**) at the University of Genoa, Italy (2025–2027), based in Genova.
 - Exploring research questions around **hydrogen** and **critical infrastructure resilience**, with the aim of contributing to international research and pursuing a **Ph.D.**
-- Running **Agent Factory** experiments and shipping AI-assisted tools and mathematics education products.
+- Measuring **LLMs on engineering problems** with **llm-engineering-eval**, and shipping AI-assisted tools and mathematics education products.
 
 ---
 
