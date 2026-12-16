@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """Update the Problem of the Week block in README.md.
 
-The problem is chosen from data/problems.json using the current ISO week
-number: index = (week - 1) % number_of_problems. The rendered Markdown block
-is inserted between the <!-- POTW:START --> and <!-- POTW:END --> markers in
-README.md. The script is idempotent and uses only the Python standard library.
+The problem data is downloaded from Kursat6155/problem-of-the-week (override
+with the POTW_SOURCE_URL environment variable) and falls back to the local
+copy at data/problems.json if the download fails. The problem is chosen using
+the current ISO week number: index = (week - 1) % number_of_problems. The
+rendered Markdown block is inserted between the <!-- POTW:START --> and
+<!-- POTW:END --> markers in README.md. The script is idempotent and uses only
+the Python standard library.
 """
 
 from __future__ import annotations
@@ -12,12 +15,20 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import os
 import sys
+import urllib.request
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
 PROBLEMS_FILE = ROOT / "data" / "problems.json"
+DEFAULT_SOURCE_URL = (
+    "https://raw.githubusercontent.com/Kursat6155/problem-of-the-week/"
+    "main/src/potw/data/problems.json"
+)
+SOURCE_URL = os.environ.get("POTW_SOURCE_URL") or DEFAULT_SOURCE_URL
+FETCH_TIMEOUT = 20
 README_FILE = ROOT / "README.md"
 START_MARKER = "<!-- POTW:START -->"
 END_MARKER = "<!-- POTW:END -->"
@@ -29,11 +40,9 @@ PILLARS = {
 }
 
 
-def load_problems(path: Path) -> list[dict[str, Any]]:
-    with path.open(encoding="utf-8") as fh:
-        problems = json.load(fh)
+def validate_problems(problems: Any, source: str) -> list[dict[str, Any]]:
     if not isinstance(problems, list) or not problems:
-        raise ValueError(f"{path} must contain a non-empty JSON array")
+        raise ValueError(f"{source} must contain a non-empty JSON array")
     for problem in problems:
         missing = {"id", "pillar", "title", "problem", "hint", "answer"} - set(problem)
         if missing:
@@ -43,6 +52,31 @@ def load_problems(path: Path) -> list[dict[str, Any]]:
         if problem["pillar"] not in PILLARS:
             raise ValueError(f"Problem {problem['id']} has unknown pillar {problem['pillar']!r}")
     return sorted(problems, key=lambda p: int(p["id"]))
+
+
+def load_problems(path: Path) -> list[dict[str, Any]]:
+    with path.open(encoding="utf-8") as fh:
+        problems = json.load(fh)
+    return validate_problems(problems, str(path))
+
+
+def fetch_problems(url: str) -> list[dict[str, Any]]:
+    with urllib.request.urlopen(url, timeout=FETCH_TIMEOUT) as response:
+        raw = response.read()
+    problems = json.loads(raw.decode("utf-8"))
+    return validate_problems(problems, url)
+
+
+def load_source_problems(url: str, fallback_path: Path) -> list[dict[str, Any]]:
+    try:
+        return fetch_problems(url)
+    except Exception as exc:
+        print(
+            f"warning: failed to download problems from {url} ({exc}); "
+            f"falling back to {fallback_path}",
+            file=sys.stderr,
+        )
+        return load_problems(fallback_path)
 
 
 def pick_problem(problems: list[dict[str, Any]], week: int) -> dict[str, Any]:
@@ -99,8 +133,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--problems",
         type=Path,
-        default=PROBLEMS_FILE,
-        help="Path to problems.json (defaults to data/problems.json)",
+        default=None,
+        help=(
+            "Load problems from this local JSON file instead of downloading "
+            "the remote source"
+        ),
     )
     args = parser.parse_args(argv)
 
@@ -111,7 +148,10 @@ def main(argv: list[str] | None = None) -> int:
             parser.error("--week must be between 1 and 53")
         week = args.week
 
-    problems = load_problems(args.problems)
+    if args.problems is not None:
+        problems = load_problems(args.problems)
+    else:
+        problems = load_source_problems(SOURCE_URL, PROBLEMS_FILE)
     problem = pick_problem(problems, week)
     block = render_block(problem)
 
