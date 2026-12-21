@@ -136,18 +136,18 @@ One short engineering-flavoured problem, rotated every Monday across energy, AI 
 Full archive and machine-checked solutions: [problem-of-the-week](https://github.com/Kursat6155/problem-of-the-week) · [browse online](https://kursat6155.github.io/problem-of-the-week/)
 
 <!-- POTW:START -->
-### Choosing a committee
+### Synchronous generator speed
 
-📐 **Mathematics** · Problem #51
+⚡ **Energy** · Problem #52
 
-How many different 3-person committees can be formed from a group of 7 people?
+A four-pole synchronous generator operates in a 50 Hz grid. At what synchronous speed does it rotate, in rpm?
 
 <details>
-<summary>📐 Hint &amp; answer</summary>
+<summary>⚡ Hint &amp; answer</summary>
 
-**Hint:** Order does not matter; use $\binom{7}{3}$.
+**Hint:** $n = 120 f / p$ where $p$ is the number of poles.
 
-**Answer:** $\binom{7}{3} = \frac{7 \times 6 \times 5}{3 \times 2 \times 1} = \mathbf{35}$.
+**Answer:** $n = 120 \times 50 / 4 = \mathbf{1500\,rpm}$.
 
 </details>
 <!-- POTW:END -->
