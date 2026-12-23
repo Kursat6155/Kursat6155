@@ -94,7 +94,12 @@ Founder of **Matematiğin Denizi**, an independent mathematics education brand d
       <a href="https://github.com/Kursat6155/strategic-program-planner/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/strategic-program-planner/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
       <img src="https://img.shields.io/github/v/release/Kursat6155/strategic-program-planner?color=E8803F" alt="Latest release" />
     </td>
-    <td></td>
+    <td valign="top" width="33%">
+      <a href="https://github.com/Kursat6155/robust-energy-design"><b>robust-energy-design</b></a><br/>
+      Uncertainty analysis, robust sizing and measurement checking for energy systems: a green hydrogen plant on real weather at three sites.<br/>
+      <a href="https://github.com/Kursat6155/robust-energy-design/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/robust-energy-design/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <img src="https://img.shields.io/github/v/release/Kursat6155/robust-energy-design?color=E8803F" alt="Latest release" />
+    </td>
     <td></td>
   </tr>
 </table>
