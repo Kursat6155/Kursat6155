@@ -80,7 +80,12 @@ Founder of **Matematiğin Denizi**, an independent mathematics education brand d
       <a href="https://github.com/Kursat6155/llm-engineering-eval/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/llm-engineering-eval/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
       <img src="https://img.shields.io/github/v/release/Kursat6155/llm-engineering-eval?color=E8803F" alt="Latest release" />
     </td>
-    <td></td>
+    <td valign="top" width="33%">
+      <a href="https://github.com/Kursat6155/microgrid-energy-manager"><b>microgrid-energy-manager</b></a><br/>
+      Tariff rules, rolling MILP optimisation and reinforcement learning compared on one microgrid and one test year, against a rigorous lower bound.<br/>
+      <a href="https://github.com/Kursat6155/microgrid-energy-manager/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/microgrid-energy-manager/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <img src="https://img.shields.io/github/v/release/Kursat6155/microgrid-energy-manager?color=E8803F" alt="Latest release" />
+    </td>
   </tr>
 </table>
 
