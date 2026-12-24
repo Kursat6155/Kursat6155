@@ -100,7 +100,12 @@ Founder of **Matematiğin Denizi**, an independent mathematics education brand d
       <a href="https://github.com/Kursat6155/robust-energy-design/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/robust-energy-design/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
       <img src="https://img.shields.io/github/v/release/Kursat6155/robust-energy-design?color=E8803F" alt="Latest release" />
     </td>
-    <td></td>
+    <td valign="top" width="33%">
+      <a href="https://github.com/Kursat6155/energy-supply-routes"><b>energy-supply-routes</b></a><br/>
+      Where crude oil and LNG flows go when a chokepoint closes: open-data sea routes, disruption models tested on 2026, and reserve hub location.<br/>
+      <a href="https://github.com/Kursat6155/energy-supply-routes/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/energy-supply-routes/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <img src="https://img.shields.io/github/v/release/Kursat6155/energy-supply-routes?color=E8803F" alt="Latest release" />
+    </td>
   </tr>
 </table>
 
