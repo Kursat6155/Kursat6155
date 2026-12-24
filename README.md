@@ -107,6 +107,14 @@ Founder of **Matematiğin Denizi**, an independent mathematics education brand d
       <img src="https://img.shields.io/github/v/release/Kursat6155/energy-supply-routes?color=E8803F" alt="Latest release" />
     </td>
   </tr>
+  <tr>
+    <td valign="top" colspan="3">
+      <a href="https://github.com/Kursat6155/grid-operator-sim"><b>grid-operator-sim</b></a> · <a href="https://kursat6155.github.io/grid-operator-sim/"><b>▶ play the browser game</b></a><br/>
+      What it takes to keep a power grid alive: frequency, adequacy, cascading failures and operator decisions on open data, checked against the 9 August 2019 GB event. The game "Keep the Lights On" runs on the same equations.<br/>
+      <a href="https://github.com/Kursat6155/grid-operator-sim/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/grid-operator-sim/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <img src="https://img.shields.io/github/v/release/Kursat6155/grid-operator-sim?color=E8803F" alt="Latest release" />
+    </td>
+  </tr>
 </table>
 
 ---
