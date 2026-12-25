@@ -48,6 +48,14 @@ Founder of **Matematiğin Denizi**, an independent mathematics education brand d
 
 <table>
   <tr>
+    <td valign="top" colspan="3">
+      <b>Start here:</b> <a href="https://github.com/Kursat6155/strategos-portfolio"><b>strategos-portfolio</b></a> · <a href="https://kursat6155.github.io/strategos-portfolio/"><b>open the topic explorer</b></a><br/>
+      One searchable map of six projects on energy systems, optimisation, risk and applied mathematics: 75 topics, each linked to a teaching page and tested code.<br/>
+      <a href="https://github.com/Kursat6155/strategos-portfolio/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/strategos-portfolio/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <img src="https://img.shields.io/github/v/release/Kursat6155/strategos-portfolio?color=E8803F" alt="Latest release" />
+    </td>
+  </tr>
+  <tr>
     <td valign="top" width="33%">
       <a href="https://github.com/Kursat6155/hydrogen-power-model"><b>hydrogen-power-model</b></a><br/>
       Transparent Python model of electricity from hydrogen: electrolyser, storage, PEM fuel cell, round-trip efficiency and LCOH. Inspired by my ITU graduation project.<br/>
