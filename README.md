@@ -120,7 +120,7 @@ Founder of **Matematiğin Denizi**, an independent mathematics education brand d
       <a href="https://github.com/Kursat6155/pde-lab"><b>pde-lab</b></a><br/>
       Partial differential equations from a vibrating string to a buried power cable: solvers checked against exact solutions, then tested on a heated sand box and 14 years of measured soil temperatures.<br/>
       <a href="https://github.com/Kursat6155/pde-lab/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/pde-lab/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-      <img src="https://img.shields.io/github/v/release/Kursat6155/pde-lab?color=E8803F" alt="Latest release" />
+      <img src="https://img.shields.io/github/v/release/Kursat6155/pde-lab?label=release&color=E8803F" alt="Latest release" />
     </td>
   </tr>
 </table>
