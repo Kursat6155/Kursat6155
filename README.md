@@ -14,6 +14,18 @@
 
 ---
 
+## Can you keep the lights on?
+
+<p align="center">
+  <a href="https://kursat6155.github.io/grid-operator-sim/"><img src="https://raw.githubusercontent.com/Kursat6155/grid-operator-sim/main/docs/img/game.gif" alt="Power grid game: one overloaded line trips, two more follow, and 307 MW of demand is cut" width="760" /></a>
+</p>
+
+One overloaded line trips, two more follow, and 307 MW of demand is cut. **[Play it in your browser](https://kursat6155.github.io/grid-operator-sim/)** (free, no sign-up) and try to stop it. The physics comes from [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim), checked against two recorded 2019 events in Great Britain.
+
+I publish open projects on energy, AI and applied mathematics, and a short engineering problem every week. **Follow me here on GitHub** if you want to see the next one.
+
+---
+
 ## What I work on
 
 <p align="center">
