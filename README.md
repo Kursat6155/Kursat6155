@@ -20,7 +20,7 @@
   <a href="https://kursat6155.github.io/grid-operator-sim/"><img src="https://raw.githubusercontent.com/Kursat6155/grid-operator-sim/main/docs/img/game.gif" alt="Power grid game: one overloaded line trips, two more follow, and 307 MW of demand is cut" width="760" /></a>
 </p>
 
-One overloaded line trips, two more follow, and 307 MW of demand is cut. **[Play it in your browser](https://kursat6155.github.io/grid-operator-sim/)** (free, no sign-up) and try to stop it. The physics comes from [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim), checked against two recorded 2019 events in Great Britain.
+One overloaded line trips, two more follow, and 307 MW of demand is cut. **[Play it in your browser](https://kursat6155.github.io/grid-operator-sim/)** (free, no sign-up) and try to stop it. The physics comes from [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim), checked against two recorded 2019 events in Great Britain. It is listed in [best-of-ps](https://github.com/ps-wiki/best-of-ps), a curated list of open-source power system projects.
 
 I publish open projects on energy, AI and applied mathematics, and a short engineering problem every week. **Follow me here on GitHub** if you want to see the next one.
 
@@ -90,7 +90,7 @@ Founder of **Matematiğin Denizi**, an independent mathematics education brand d
   <tr>
     <td valign="top" width="33%">
       <a href="https://github.com/Kursat6155/power-systems-notebooks"><b>power-systems-notebooks</b></a><br/>
-      Newton–Raphson load flow, short circuit, economic dispatch and LOLE reliability from first principles; validated against pandapower on IEEE 9/14-bus.<br/>
+      Newton–Raphson load flow, short circuit, economic dispatch and LOLE reliability from first principles; validated against pandapower on IEEE 9/14-bus. <a href="https://colab.research.google.com/github/Kursat6155/power-systems-notebooks/blob/main/notebooks/01_load_flow.ipynb">Run it in Colab</a>.<br/>
       <a href="https://github.com/Kursat6155/power-systems-notebooks/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/power-systems-notebooks/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
       <img src="https://img.shields.io/github/v/release/Kursat6155/power-systems-notebooks?color=E8803F" alt="Latest release" />
     </td>
