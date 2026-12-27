@@ -22,6 +22,16 @@
 
 One overloaded line trips, two more follow, and 307 MW of demand is cut. **[Play it in your browser](https://kursat6155.github.io/grid-operator-sim/)** (free, no sign-up) and try to stop it. The physics comes from [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim), checked against two recorded 2019 events in Great Britain. It is listed in [best-of-ps](https://github.com/ps-wiki/best-of-ps), a curated list of open-source power system projects.
 
+## Can you spot the wrong physics?
+
+<p align="center">
+  <a href="https://kursat6155.github.io/simulations-that-lie/"><img src="https://raw.githubusercontent.com/Kursat6155/simulations-that-lie/main/docs/img/game.gif" alt="Two pendulums swing side by side; an instrument shows that one has the wrong period" width="480" /></a>
+</p>
+
+Two simulations run side by side. Both look right, and one has a bug in its physics. **[Find the liar in your browser](https://kursat6155.github.io/simulations-that-lie/)**, then [repair the eight bugs in Python](https://github.com/Kursat6155/simulations-that-lie). To explore the science itself, open [Eigenarium](https://eigenarium.com/en/), my free site with 48 live simulations.
+
+---
+
 I publish open projects on energy, AI and applied mathematics, and a short engineering problem every week. **Follow me here on GitHub** if you want to see the next one.
 
 ---
