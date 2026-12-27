@@ -47,9 +47,20 @@ Free, in your browser, no sign-up. The numbers behind each game are checked, and
       <a href="https://kursat6155.github.io/simulations-that-lie/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/simulations-that-lie">Source</a>
     </td>
   </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://kursat6155.github.io/balance-the-shortest-pole/"><img src="https://raw.githubusercontent.com/Kursat6155/balance-the-shortest-pole/main/docs/img/game.gif" alt="A base moves left and right to keep a ball on a shrinking pole upright" width="100%" /></a><br/>
+      <b>How short a pole can you balance?</b><br/>
+      Your reaction time sets a limit for a robot: the distance a ball falls while it reacts. The proof takes two derivatives. Can you beat it?<br/>
+      <a href="https://kursat6155.github.io/balance-the-shortest-pole/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/balance-the-shortest-pole">Source</a>
+    </td>
+    <td valign="top" width="50%">
+      <b>Want to explore the science itself?</b><br/>
+      <a href="https://eigenarium.com/en/"><b>Eigenarium</b></a> is my free site with 48 live simulations, from fluid flow and trusses to pendulums and gases.<br/>
+      <a href="https://eigenarium.com/en/"><b>▶ Open Eigenarium</b></a>
+    </td>
+  </tr>
 </table>
-
-To explore the science itself, open [**Eigenarium**](https://eigenarium.com/en/), my free site with 48 live simulations.
 
 ---
 
