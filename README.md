@@ -55,6 +55,20 @@ Free, in your browser, no sign-up. The numbers behind each game are checked, and
       <a href="https://kursat6155.github.io/balance-the-shortest-pole/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/balance-the-shortest-pole">Source</a>
     </td>
     <td valign="top" width="50%">
+      <a href="https://kursat6155.github.io/guard-the-grid/"><img src="https://raw.githubusercontent.com/Kursat6155/guard-the-grid/main/docs/img/game.gif" alt="False meter readings spread over a power grid while the alarm level stays the same" width="100%" /></a><br/>
+      <b>Can you stop a lie that no alarm can see?</b><br/>
+      Someone fakes the meters of a power grid. Lock the right ones at the lowest price. The minimum is proven, and there is a new grid every day.<br/>
+      <a href="https://kursat6155.github.io/guard-the-grid/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/guard-the-grid">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://kursat6155.github.io/outguess-the-machine/"><img src="https://raw.githubusercontent.com/Kursat6155/outguess-the-machine/main/docs/img/game.gif" alt="Three gates of different value; the guard moves and the machine attacks" width="100%" /></a><br/>
+      <b>Can a machine predict you?</b><br/>
+      Guard three gates while it learns your habits. Mathematics says how unpredictable you need to be. Write a bot and join the tournament.<br/>
+      <a href="https://kursat6155.github.io/outguess-the-machine/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/outguess-the-machine">Source</a>
+    </td>
+    <td valign="top" width="50%">
       <b>Want to explore the science itself?</b><br/>
       <a href="https://eigenarium.com/en/"><b>Eigenarium</b></a> is my free site with 48 live simulations, from fluid flow and trusses to pendulums and gases.<br/>
       <a href="https://eigenarium.com/en/"><b>▶ Open Eigenarium</b></a>
