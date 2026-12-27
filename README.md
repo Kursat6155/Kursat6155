@@ -27,48 +27,56 @@ Free, in your browser, no sign-up. The numbers behind each game are checked, and
       <a href="https://kursat6155.github.io/draw-a-wind-tunnel/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/draw-a-wind-tunnel">Source</a>
     </td>
     <td valign="top" width="50%">
+      <a href="https://kursat6155.github.io/fewer-lines-more-power/"><img src="https://raw.githubusercontent.com/Kursat6155/fewer-lines-more-power/main/docs/img/game.gif" alt="Lines of a power grid are switched off and the delivered power rises from 42 to 97 MW" width="100%" /></a><br/>
+      <b>Can you deliver more power with fewer lines?</b><br/>
+      Switch off a power line and the grid can carry more. Find the best combination; the maximum is proven, and there is a new grid every day.<br/>
+      <a href="https://kursat6155.github.io/fewer-lines-more-power/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/fewer-lines-more-power">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
       <a href="https://kursat6155.github.io/lightest-bridge/"><img src="https://raw.githubusercontent.com/Kursat6155/lightest-bridge/main/docs/img/game.gif" alt="A truss is drawn bar by bar and compared with the proven lightest design" width="100%" /></a><br/>
       <b>Can you draw the lightest bridge?</b><br/>
       Draw a truss and see how far you are from the lightest one possible. The minimum comes with a mathematical proof.<br/>
       <a href="https://kursat6155.github.io/lightest-bridge/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/lightest-bridge">Source</a>
     </td>
-  </tr>
-  <tr>
     <td valign="top" width="50%">
       <a href="https://kursat6155.github.io/grid-operator-sim/"><img src="https://raw.githubusercontent.com/Kursat6155/grid-operator-sim/main/docs/img/game.gif" alt="Power grid game: one overloaded line trips, two more follow, and 307 MW of demand is cut" width="100%" /></a><br/>
       <b>Can you keep the lights on?</b><br/>
       One overloaded line trips, two more follow, and 307 MW of demand is cut. Checked against two recorded 2019 events in Great Britain, and listed in <a href="https://github.com/ps-wiki/best-of-ps">best-of-ps</a>.<br/>
       <a href="https://kursat6155.github.io/grid-operator-sim/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/grid-operator-sim">Source</a>
     </td>
+  </tr>
+  <tr>
     <td valign="top" width="50%">
       <a href="https://kursat6155.github.io/simulations-that-lie/"><img src="https://raw.githubusercontent.com/Kursat6155/simulations-that-lie/main/docs/img/game.gif" alt="Two pendulums swing side by side; an instrument shows that one has the wrong period" width="100%" /></a><br/>
       <b>Can you spot the wrong physics?</b><br/>
       Two simulations look right, and one has a bug. Find it, then repair the eight bugs in Python.<br/>
       <a href="https://kursat6155.github.io/simulations-that-lie/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/simulations-that-lie">Source</a>
     </td>
-  </tr>
-  <tr>
     <td valign="top" width="50%">
       <a href="https://kursat6155.github.io/balance-the-shortest-pole/"><img src="https://raw.githubusercontent.com/Kursat6155/balance-the-shortest-pole/main/docs/img/game.gif" alt="A base moves left and right to keep a ball on a shrinking pole upright" width="100%" /></a><br/>
       <b>How short a pole can you balance?</b><br/>
       Your reaction time sets a limit for a robot: the distance a ball falls while it reacts. The proof takes two derivatives. Can you beat it?<br/>
       <a href="https://kursat6155.github.io/balance-the-shortest-pole/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/balance-the-shortest-pole">Source</a>
     </td>
+  </tr>
+  <tr>
     <td valign="top" width="50%">
       <a href="https://kursat6155.github.io/guard-the-grid/"><img src="https://raw.githubusercontent.com/Kursat6155/guard-the-grid/main/docs/img/game.gif" alt="False meter readings spread over a power grid while the alarm level stays the same" width="100%" /></a><br/>
       <b>Can you stop a lie that no alarm can see?</b><br/>
       Someone fakes the meters of a power grid. Lock the right ones at the lowest price. The minimum is proven, and there is a new grid every day.<br/>
       <a href="https://kursat6155.github.io/guard-the-grid/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/guard-the-grid">Source</a>
     </td>
-  </tr>
-  <tr>
     <td valign="top" width="50%">
       <a href="https://kursat6155.github.io/outguess-the-machine/"><img src="https://raw.githubusercontent.com/Kursat6155/outguess-the-machine/main/docs/img/game.gif" alt="Three gates of different value; the guard moves and the machine attacks" width="100%" /></a><br/>
       <b>Can a machine predict you?</b><br/>
       Guard three gates while it learns your habits. Mathematics says how unpredictable you need to be. Write a bot and join the tournament.<br/>
       <a href="https://kursat6155.github.io/outguess-the-machine/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/outguess-the-machine">Source</a>
     </td>
-    <td valign="top" width="50%">
+  </tr>
+  <tr>
+    <td valign="top" colspan="2">
       <b>Want to explore the science itself?</b><br/>
       <a href="https://eigenarium.com/en/"><b>Eigenarium</b></a> is my free site with 48 live simulations, from fluid flow and trusses to pendulums and gases.<br/>
       <a href="https://eigenarium.com/en/"><b>▶ Open Eigenarium</b></a>
