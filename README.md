@@ -14,21 +14,42 @@
 
 ---
 
-## Can you keep the lights on?
+## Play with real engineering
 
-<p align="center">
-  <a href="https://kursat6155.github.io/grid-operator-sim/"><img src="https://raw.githubusercontent.com/Kursat6155/grid-operator-sim/main/docs/img/game.gif" alt="Power grid game: one overloaded line trips, two more follow, and 307 MW of demand is cut" width="760" /></a>
-</p>
+Free, in your browser, no sign-up. The numbers behind each game are checked, and the source shows how.
 
-One overloaded line trips, two more follow, and 307 MW of demand is cut. **[Play it in your browser](https://kursat6155.github.io/grid-operator-sim/)** (free, no sign-up) and try to stop it. The physics comes from [grid-operator-sim](https://github.com/Kursat6155/grid-operator-sim), checked against two recorded 2019 events in Great Britain. It is listed in [best-of-ps](https://github.com/ps-wiki/best-of-ps), a curated list of open-source power system projects.
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://kursat6155.github.io/draw-a-wind-tunnel/"><img src="https://raw.githubusercontent.com/Kursat6155/draw-a-wind-tunnel/main/docs/img/game.gif" alt="Vortices behind a round payload disappear when a tail is drawn behind it" width="100%" /></a><br/>
+      <b>Can you draw a shape with less drag?</b><br/>
+      Draw around the payload and measure the drag. The flow solver is compared with a published benchmark. Beat the record and your name goes on the list.<br/>
+      <a href="https://kursat6155.github.io/draw-a-wind-tunnel/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/draw-a-wind-tunnel">Source</a>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://kursat6155.github.io/lightest-bridge/"><img src="https://raw.githubusercontent.com/Kursat6155/lightest-bridge/main/docs/img/game.gif" alt="A truss is drawn bar by bar and compared with the proven lightest design" width="100%" /></a><br/>
+      <b>Can you draw the lightest bridge?</b><br/>
+      Draw a truss and see how far you are from the lightest one possible. The minimum comes with a mathematical proof.<br/>
+      <a href="https://kursat6155.github.io/lightest-bridge/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/lightest-bridge">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <a href="https://kursat6155.github.io/grid-operator-sim/"><img src="https://raw.githubusercontent.com/Kursat6155/grid-operator-sim/main/docs/img/game.gif" alt="Power grid game: one overloaded line trips, two more follow, and 307 MW of demand is cut" width="100%" /></a><br/>
+      <b>Can you keep the lights on?</b><br/>
+      One overloaded line trips, two more follow, and 307 MW of demand is cut. Checked against two recorded 2019 events in Great Britain, and listed in <a href="https://github.com/ps-wiki/best-of-ps">best-of-ps</a>.<br/>
+      <a href="https://kursat6155.github.io/grid-operator-sim/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/grid-operator-sim">Source</a>
+    </td>
+    <td valign="top" width="50%">
+      <a href="https://kursat6155.github.io/simulations-that-lie/"><img src="https://raw.githubusercontent.com/Kursat6155/simulations-that-lie/main/docs/img/game.gif" alt="Two pendulums swing side by side; an instrument shows that one has the wrong period" width="100%" /></a><br/>
+      <b>Can you spot the wrong physics?</b><br/>
+      Two simulations look right, and one has a bug. Find it, then repair the eight bugs in Python.<br/>
+      <a href="https://kursat6155.github.io/simulations-that-lie/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/simulations-that-lie">Source</a>
+    </td>
+  </tr>
+</table>
 
-## Can you spot the wrong physics?
-
-<p align="center">
-  <a href="https://kursat6155.github.io/simulations-that-lie/"><img src="https://raw.githubusercontent.com/Kursat6155/simulations-that-lie/main/docs/img/game.gif" alt="Two pendulums swing side by side; an instrument shows that one has the wrong period" width="480" /></a>
-</p>
-
-Two simulations run side by side. Both look right, and one has a bug in its physics. **[Find the liar in your browser](https://kursat6155.github.io/simulations-that-lie/)**, then [repair the eight bugs in Python](https://github.com/Kursat6155/simulations-that-lie). To explore the science itself, open [Eigenarium](https://eigenarium.com/en/), my free site with 48 live simulations.
+To explore the science itself, open [**Eigenarium**](https://eigenarium.com/en/), my free site with 48 live simulations.
 
 ---
 
