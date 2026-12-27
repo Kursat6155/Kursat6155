@@ -27,7 +27,7 @@ Free, in your browser, no sign-up. The numbers behind each game are checked, and
       <a href="https://kursat6155.github.io/draw-a-wind-tunnel/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/draw-a-wind-tunnel">Source</a>
     </td>
     <td valign="top" width="50%">
-      <a href="https://kursat6155.github.io/fewer-lines-more-power/"><img src="https://raw.githubusercontent.com/Kursat6155/fewer-lines-more-power/main/docs/img/game.gif" alt="Lines of a power grid are switched off and the delivered power rises from 42 to 97 MW" width="100%" /></a><br/>
+      <a href="https://kursat6155.github.io/fewer-lines-more-power/"><img src="https://raw.githubusercontent.com/Kursat6155/fewer-lines-more-power/main/docs/img/game.gif" alt="Lines of a power grid are switched off and the delivered power rises from 40 to 118 MW" width="100%" /></a><br/>
       <b>Can you deliver more power with fewer lines?</b><br/>
       Switch off a power line and the grid can carry more. Find the best combination; the maximum is proven, and there is a new grid every day.<br/>
       <a href="https://kursat6155.github.io/fewer-lines-more-power/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/fewer-lines-more-power">Source</a>
