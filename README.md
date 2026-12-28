@@ -261,18 +261,18 @@ One short engineering-flavoured problem, rotated every Monday across energy, AI 
 Full archive and machine-checked solutions: [problem-of-the-week](https://github.com/Kursat6155/problem-of-the-week) · [browse online](https://kursat6155.github.io/problem-of-the-week/)
 
 <!-- POTW:START -->
-### Synchronous generator speed
+### Fuel-cell stack output
 
-⚡ **Energy** · Problem #52
+⚡ **Energy** · Problem #01
 
-A four-pole synchronous generator operates in a 50 Hz grid. At what synchronous speed does it rotate, in rpm?
+A hydrogen fuel-cell stack has 60 cells in series. Each cell outputs 0.70 V at a current of 50 A. What is the total stack power in kW?
 
 <details>
 <summary>⚡ Hint &amp; answer</summary>
 
-**Hint:** $n = 120 f / p$ where $p$ is the number of poles.
+**Hint:** Cells in series add voltage; power is voltage times current.
 
-**Answer:** $n = 120 \times 50 / 4 = \mathbf{1500\,rpm}$.
+**Answer:** $P = 0.70 \times 60 \times 50 = 2100\thinspace \text{W} = \mathbf{2.1\thinspace kW}$.
 
 </details>
 <!-- POTW:END -->
