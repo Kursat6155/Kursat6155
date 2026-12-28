@@ -124,50 +124,25 @@ The same subjects as short challenges in your browser: free, no sign-up, with th
 
 <table>
   <tr>
-    <td valign="top" width="25%">
+    <td valign="top" width="50%">
       <a href="https://kursat6155.github.io/fewer-lines-more-power/"><img src="https://raw.githubusercontent.com/Kursat6155/fewer-lines-more-power/main/docs/img/game.gif" alt="Lines of a power grid are switched off and the delivered power rises from 40 to 118 MW" width="100%" /></a><br/>
       <b>Can fewer power lines deliver more?</b><br/>
       <a href="https://kursat6155.github.io/fewer-lines-more-power/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/fewer-lines-more-power">Source</a>
     </td>
-    <td valign="top" width="25%">
-      <a href="https://kursat6155.github.io/guard-the-grid/"><img src="https://raw.githubusercontent.com/Kursat6155/guard-the-grid/main/docs/img/game.gif" alt="False meter readings spread over a power grid while the alarm level stays the same" width="100%" /></a><br/>
-      <b>Can you stop a lie that no alarm can see?</b><br/>
-      <a href="https://kursat6155.github.io/guard-the-grid/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/guard-the-grid">Source</a>
-    </td>
-    <td valign="top" width="25%">
-      <a href="https://kursat6155.github.io/grid-operator-sim/"><img src="https://raw.githubusercontent.com/Kursat6155/grid-operator-sim/main/docs/img/game.gif" alt="Power grid game: one overloaded line trips, two more follow, and 307 MW of demand is cut" width="100%" /></a><br/>
-      <b>Can you keep the lights on?</b><br/>
-      <a href="https://kursat6155.github.io/grid-operator-sim/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/grid-operator-sim">Source</a>
-    </td>
-    <td valign="top" width="25%">
-      <a href="https://kursat6155.github.io/outguess-the-machine/"><img src="https://raw.githubusercontent.com/Kursat6155/outguess-the-machine/main/docs/img/game.gif" alt="Three gates of different value; the guard moves and the machine attacks" width="100%" /></a><br/>
-      <b>Can a machine predict you?</b><br/>
-      <a href="https://kursat6155.github.io/outguess-the-machine/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/outguess-the-machine">Source</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="25%">
-      <a href="https://kursat6155.github.io/lightest-bridge/"><img src="https://raw.githubusercontent.com/Kursat6155/lightest-bridge/main/docs/img/game.gif" alt="A truss is drawn bar by bar and compared with the proven lightest design" width="100%" /></a><br/>
-      <b>Can you draw the lightest bridge?</b><br/>
-      <a href="https://kursat6155.github.io/lightest-bridge/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/lightest-bridge">Source</a>
-    </td>
-    <td valign="top" width="25%">
+    <td valign="top" width="50%">
       <a href="https://kursat6155.github.io/draw-a-wind-tunnel/"><img src="https://raw.githubusercontent.com/Kursat6155/draw-a-wind-tunnel/main/docs/img/game.gif" alt="Vortices behind a round payload disappear when a tail is drawn behind it" width="100%" /></a><br/>
       <b>Can you draw a shape with less drag?</b><br/>
       <a href="https://kursat6155.github.io/draw-a-wind-tunnel/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/draw-a-wind-tunnel">Source</a>
     </td>
-    <td valign="top" width="25%">
-      <a href="https://kursat6155.github.io/balance-the-shortest-pole/"><img src="https://raw.githubusercontent.com/Kursat6155/balance-the-shortest-pole/main/docs/img/game.gif" alt="A base moves left and right to keep a ball on a shrinking pole upright" width="100%" /></a><br/>
-      <b>How short a pole can you balance?</b><br/>
-      <a href="https://kursat6155.github.io/balance-the-shortest-pole/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/balance-the-shortest-pole">Source</a>
-    </td>
-    <td valign="top" width="25%">
-      <a href="https://kursat6155.github.io/simulations-that-lie/"><img src="https://raw.githubusercontent.com/Kursat6155/simulations-that-lie/main/docs/img/game.gif" alt="Two pendulums swing side by side; an instrument shows that one has the wrong period" width="100%" /></a><br/>
-      <b>Can you spot the wrong physics?</b><br/>
-      <a href="https://kursat6155.github.io/simulations-that-lie/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/simulations-that-lie">Source</a>
-    </td>
   </tr>
 </table>
+
+- [**Can you stop a lie that no alarm can see?**](https://kursat6155.github.io/guard-the-grid/) False meter readings on a power grid · [source](https://github.com/Kursat6155/guard-the-grid)
+- [**Can you keep the lights on?**](https://kursat6155.github.io/grid-operator-sim/) Cascading line outages · [source](https://github.com/Kursat6155/grid-operator-sim)
+- [**Can you draw the lightest bridge?**](https://kursat6155.github.io/lightest-bridge/) Truss design with a proven minimum · [source](https://github.com/Kursat6155/lightest-bridge)
+- [**How short a pole can you balance?**](https://kursat6155.github.io/balance-the-shortest-pole/) The limit that reaction time sets for control · [source](https://github.com/Kursat6155/balance-the-shortest-pole)
+- [**Can a machine predict you?**](https://kursat6155.github.io/outguess-the-machine/) Game theory against a learning attacker · [source](https://github.com/Kursat6155/outguess-the-machine)
+- [**Can you spot the wrong physics?**](https://kursat6155.github.io/simulations-that-lie/) Finding bugs in simulations · [source](https://github.com/Kursat6155/simulations-that-lie)
 
 More live simulations, 48 in all, are on my free science site [**Eigenarium**](https://eigenarium.com/en/).
 
