@@ -27,7 +27,7 @@ Open code with tests, stated assumptions and results you can reproduce.
     <td valign="top" width="50%">
       <a href="https://github.com/Kursat6155/grid-operator-sim"><img src="https://raw.githubusercontent.com/Kursat6155/grid-operator-sim/main/docs/img/frequency_validation.png" alt="Simulated and recorded grid frequency for two 2019 events in Great Britain" width="100%" /></a><br/>
       <b>What does it take to keep a power grid alive?</b><br/>
-      Frequency, adequacy, cascading failures and operator decisions, checked against two recorded 2019 events in Great Britain. Listed in <a href="https://github.com/ps-wiki/best-of-ps">best-of-ps</a>.<br/>
+      Frequency, adequacy, cascading failures and operator decisions, checked against two recorded 2019 events in Great Britain. New: the overvoltage cascade of 28 April 2025. Listed in <a href="https://github.com/ps-wiki/best-of-ps">best-of-ps</a>.<br/>
       <a href="https://github.com/Kursat6155/grid-operator-sim"><b>grid-operator-sim</b></a> <a href="https://github.com/Kursat6155/grid-operator-sim/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/grid-operator-sim/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
     </td>
     <td valign="top" width="50%">
@@ -146,7 +146,7 @@ The same subjects as short challenges in your browser: free, no sign-up, with th
 </table>
 
 - [**Can you stop a lie that no alarm can see?**](https://kursat6155.github.io/guard-the-grid/) False meter readings on a power grid · [source](https://github.com/Kursat6155/guard-the-grid)
-- [**Can you keep the lights on?**](https://kursat6155.github.io/grid-operator-sim/) Cascading line outages · [source](https://github.com/Kursat6155/grid-operator-sim)
+- [**Can you keep the lights on?**](https://kursat6155.github.io/grid-operator-sim/) Cascading line outages and the 28 April 2025 blackout · [source](https://github.com/Kursat6155/grid-operator-sim)
 - [**Can you draw the lightest bridge?**](https://kursat6155.github.io/lightest-bridge/) Truss design with a proven minimum · [source](https://github.com/Kursat6155/lightest-bridge)
 - [**How short a pole can you balance?**](https://kursat6155.github.io/balance-the-shortest-pole/) The limit that reaction time sets for control · [source](https://github.com/Kursat6155/balance-the-shortest-pole)
 - [**Can a machine predict you?**](https://kursat6155.github.io/outguess-the-machine/) Game theory against a learning attacker · [source](https://github.com/Kursat6155/outguess-the-machine)
