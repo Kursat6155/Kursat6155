@@ -39,10 +39,10 @@ Open code with tests, stated assumptions and results you can reproduce.
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <a href="https://github.com/Kursat6155/energy-supply-routes"><img src="https://raw.githubusercontent.com/Kursat6155/energy-supply-routes/main/docs/img/disruption_2026_predicted_vs_observed.png" alt="Predicted and observed chokepoint flows in the second quarter of 2026" width="100%" /></a><br/>
-      <b>Where does oil go when a strait closes?</b><br/>
-      Open-data sea routes tested on the 2026 disruption of the Strait of Hormuz, with the cases the model misses, and the best places for shared reserves.<br/>
-      <a href="https://github.com/Kursat6155/energy-supply-routes"><b>energy-supply-routes</b></a> <a href="https://github.com/Kursat6155/energy-supply-routes/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/energy-supply-routes/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <a href="https://github.com/Kursat6155/power-systems-notebooks#electricity-market-nodal-prices"><img src="https://raw.githubusercontent.com/Kursat6155/power-systems-notebooks/main/docs/img/nodal_prices.png" alt="Electricity prices at each bus of a 5-bus and a 14-bus grid when one line is full" width="100%" /></a><br/>
+      <b>Why does electricity cost more on one side of a line?</b><br/>
+      When one line is full, power can cost 45 $/MWh although no generator asks for more than 23. Load flow, faults, reliability and market prices from first principles, checked against pandapower and published references. <a href="https://colab.research.google.com/github/Kursat6155/power-systems-notebooks/blob/main/notebooks/06_dc_opf_nodal_prices.ipynb">Run it in Colab</a>.<br/>
+      <a href="https://github.com/Kursat6155/power-systems-notebooks"><b>power-systems-notebooks</b></a> <a href="https://github.com/Kursat6155/power-systems-notebooks/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/power-systems-notebooks/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
     </td>
     <td valign="top" width="50%">
       <a href="https://github.com/Kursat6155/strategic-program-planner"><img src="https://raw.githubusercontent.com/Kursat6155/strategic-program-planner/main/docs/img/key_scurves.png" alt="Finish-date curves of a hydrogen programme under uncertainty" width="100%" /></a><br/>
@@ -55,8 +55,8 @@ Open code with tests, stated assumptions and results you can reproduce.
 
 <table>
   <tr>
-    <td valign="top" width="20%">Power systems</td>
-    <td valign="top"><a href="https://github.com/Kursat6155/power-systems-notebooks"><b>power-systems-notebooks</b></a> <a href="https://github.com/Kursat6155/power-systems-notebooks/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/power-systems-notebooks/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>Load flow, short circuit, economic dispatch, reliability and N-1 screening from first principles, checked against pandapower. <a href="https://colab.research.google.com/github/Kursat6155/power-systems-notebooks/blob/main/notebooks/01_load_flow.ipynb">Run it in Colab</a>.</td>
+    <td valign="top" width="20%">Energy security</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/energy-supply-routes"><b>energy-supply-routes</b></a> <a href="https://github.com/Kursat6155/energy-supply-routes/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/energy-supply-routes/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>Where oil and LNG go when a strait closes: open-data sea routes tested on the 2026 disruption of the Strait of Hormuz, including what the model misses.</td>
   </tr>
   <tr>
     <td valign="top" width="20%">Hydrogen</td>
