@@ -60,7 +60,7 @@ Open code with tests, stated assumptions and results you can reproduce.
   </tr>
   <tr>
     <td valign="top" width="20%">Hydrogen</td>
-    <td valign="top"><a href="https://github.com/Kursat6155/hydrogen-power-model"><b>hydrogen-power-model</b></a> <a href="https://github.com/Kursat6155/hydrogen-power-model/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/hydrogen-power-model/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>Electricity from hydrogen: electrolyser, storage, fuel cell, round-trip efficiency and cost. Inspired by my graduation project.</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/hydrogen-power-model"><b>hydrogen-power-model</b></a> <a href="https://github.com/Kursat6155/hydrogen-power-model/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/hydrogen-power-model/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>Electricity from hydrogen: electrolyser, storage, fuel cell and cost, plus how cheap a battery must be to make solar hydrogen cheaper. Inspired by my graduation project.</td>
   </tr>
   <tr>
     <td valign="top" width="20%">Design under uncertainty</td>
