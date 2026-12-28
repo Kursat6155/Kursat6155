@@ -14,79 +14,77 @@
 
 ---
 
-## Play with real engineering
+I publish open projects on energy, AI and applied mathematics, and a short engineering problem every week. **Follow me here on GitHub** if you want to see the next one.
 
-Free, in your browser, no sign-up. The numbers behind each game are checked, and the source shows how.
+---
+
+## Engineering projects
+
+Open code with tests, stated assumptions and results you can reproduce.
 
 <table>
   <tr>
     <td valign="top" width="50%">
-      <a href="https://kursat6155.github.io/draw-a-wind-tunnel/"><img src="https://raw.githubusercontent.com/Kursat6155/draw-a-wind-tunnel/main/docs/img/game.gif" alt="Vortices behind a round payload disappear when a tail is drawn behind it" width="100%" /></a><br/>
-      <b>Can you draw a shape with less drag?</b><br/>
-      Draw around the payload and measure the drag. The flow solver is compared with a published benchmark. Beat the record and your name goes on the list.<br/>
-      <a href="https://kursat6155.github.io/draw-a-wind-tunnel/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/draw-a-wind-tunnel">Source</a>
+      <a href="https://github.com/Kursat6155/grid-operator-sim"><img src="https://raw.githubusercontent.com/Kursat6155/grid-operator-sim/main/docs/img/frequency_validation.png" alt="Simulated and recorded grid frequency for two 2019 events in Great Britain" width="100%" /></a><br/>
+      <b>What does it take to keep a power grid alive?</b><br/>
+      Frequency, adequacy, cascading failures and operator decisions, checked against two recorded 2019 events in Great Britain. Listed in <a href="https://github.com/ps-wiki/best-of-ps">best-of-ps</a>.<br/>
+      <a href="https://github.com/Kursat6155/grid-operator-sim"><b>grid-operator-sim</b></a> <a href="https://github.com/Kursat6155/grid-operator-sim/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/grid-operator-sim/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
     </td>
     <td valign="top" width="50%">
-      <a href="https://kursat6155.github.io/fewer-lines-more-power/"><img src="https://raw.githubusercontent.com/Kursat6155/fewer-lines-more-power/main/docs/img/game.gif" alt="Lines of a power grid are switched off and the delivered power rises from 40 to 118 MW" width="100%" /></a><br/>
-      <b>Can you deliver more power with fewer lines?</b><br/>
-      Switch off a power line and the grid can carry more. Find the best combination; the maximum is proven, and there is a new grid every day.<br/>
-      <a href="https://kursat6155.github.io/fewer-lines-more-power/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/fewer-lines-more-power">Source</a>
+      <a href="https://github.com/Kursat6155/microgrid-energy-manager"><img src="https://raw.githubusercontent.com/Kursat6155/microgrid-energy-manager/main/docs/img/cost_gap_to_lower_bound.png" alt="Cost gap to the lower bound for rules, optimisation and reinforcement learning" width="100%" /></a><br/>
+      <b>Does reinforcement learning beat a simple rule?</b><br/>
+      Not here. On one unseen year, a tuned rule costs 2.4% more than a rigorous lower bound, rolling optimisation 1.5% and a Double DQN 11.3%.<br/>
+      <a href="https://github.com/Kursat6155/microgrid-energy-manager"><b>microgrid-energy-manager</b></a> <a href="https://github.com/Kursat6155/microgrid-energy-manager/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/microgrid-energy-manager/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <a href="https://kursat6155.github.io/lightest-bridge/"><img src="https://raw.githubusercontent.com/Kursat6155/lightest-bridge/main/docs/img/game.gif" alt="A truss is drawn bar by bar and compared with the proven lightest design" width="100%" /></a><br/>
-      <b>Can you draw the lightest bridge?</b><br/>
-      Draw a truss and see how far you are from the lightest one possible. The minimum comes with a mathematical proof.<br/>
-      <a href="https://kursat6155.github.io/lightest-bridge/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/lightest-bridge">Source</a>
+      <a href="https://github.com/Kursat6155/energy-supply-routes"><img src="https://raw.githubusercontent.com/Kursat6155/energy-supply-routes/main/docs/img/disruption_2026_predicted_vs_observed.png" alt="Predicted and observed chokepoint flows in the second quarter of 2026" width="100%" /></a><br/>
+      <b>Where does oil go when a strait closes?</b><br/>
+      Open-data sea routes tested on the 2026 disruption of the Strait of Hormuz, with the cases the model misses, and the best places for shared reserves.<br/>
+      <a href="https://github.com/Kursat6155/energy-supply-routes"><b>energy-supply-routes</b></a> <a href="https://github.com/Kursat6155/energy-supply-routes/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/energy-supply-routes/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
     </td>
     <td valign="top" width="50%">
-      <a href="https://kursat6155.github.io/grid-operator-sim/"><img src="https://raw.githubusercontent.com/Kursat6155/grid-operator-sim/main/docs/img/game.gif" alt="Power grid game: one overloaded line trips, two more follow, and 307 MW of demand is cut" width="100%" /></a><br/>
-      <b>Can you keep the lights on?</b><br/>
-      One overloaded line trips, two more follow, and 307 MW of demand is cut. Checked against two recorded 2019 events in Great Britain, and listed in <a href="https://github.com/ps-wiki/best-of-ps">best-of-ps</a>.<br/>
-      <a href="https://kursat6155.github.io/grid-operator-sim/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/grid-operator-sim">Source</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <a href="https://kursat6155.github.io/simulations-that-lie/"><img src="https://raw.githubusercontent.com/Kursat6155/simulations-that-lie/main/docs/img/game.gif" alt="Two pendulums swing side by side; an instrument shows that one has the wrong period" width="100%" /></a><br/>
-      <b>Can you spot the wrong physics?</b><br/>
-      Two simulations look right, and one has a bug. Find it, then repair the eight bugs in Python.<br/>
-      <a href="https://kursat6155.github.io/simulations-that-lie/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/simulations-that-lie">Source</a>
-    </td>
-    <td valign="top" width="50%">
-      <a href="https://kursat6155.github.io/balance-the-shortest-pole/"><img src="https://raw.githubusercontent.com/Kursat6155/balance-the-shortest-pole/main/docs/img/game.gif" alt="A base moves left and right to keep a ball on a shrinking pole upright" width="100%" /></a><br/>
-      <b>How short a pole can you balance?</b><br/>
-      Your reaction time sets a limit for a robot: the distance a ball falls while it reacts. The proof takes two derivatives. Can you beat it?<br/>
-      <a href="https://kursat6155.github.io/balance-the-shortest-pole/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/balance-the-shortest-pole">Source</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <a href="https://kursat6155.github.io/guard-the-grid/"><img src="https://raw.githubusercontent.com/Kursat6155/guard-the-grid/main/docs/img/game.gif" alt="False meter readings spread over a power grid while the alarm level stays the same" width="100%" /></a><br/>
-      <b>Can you stop a lie that no alarm can see?</b><br/>
-      Someone fakes the meters of a power grid. Lock the right ones at the lowest price. The minimum is proven, and there is a new grid every day.<br/>
-      <a href="https://kursat6155.github.io/guard-the-grid/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/guard-the-grid">Source</a>
-    </td>
-    <td valign="top" width="50%">
-      <a href="https://kursat6155.github.io/outguess-the-machine/"><img src="https://raw.githubusercontent.com/Kursat6155/outguess-the-machine/main/docs/img/game.gif" alt="Three gates of different value; the guard moves and the machine attacks" width="100%" /></a><br/>
-      <b>Can a machine predict you?</b><br/>
-      Guard three gates while it learns your habits. Mathematics says how unpredictable you need to be. Write a bot and join the tournament.<br/>
-      <a href="https://kursat6155.github.io/outguess-the-machine/"><b>▶ Play</b></a> · <a href="https://github.com/Kursat6155/outguess-the-machine">Source</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" colspan="2">
-      <b>Want to explore the science itself?</b><br/>
-      <a href="https://eigenarium.com/en/"><b>Eigenarium</b></a> is my free site with 48 live simulations, from fluid flow and trusses to pendulums and gases.<br/>
-      <a href="https://eigenarium.com/en/"><b>▶ Open Eigenarium</b></a>
+      <a href="https://github.com/Kursat6155/strategic-program-planner"><img src="https://raw.githubusercontent.com/Kursat6155/strategic-program-planner/main/docs/img/key_scurves.png" alt="Finish-date curves of a hydrogen programme under uncertainty" width="100%" /></a><br/>
+      <b>How late will the project really be?</b><br/>
+      A critical path promises 34 weeks. With limited teams, uncertainty and risks, the date you can promise with 80% confidence is week 51.5. Illustrative case; solver tested on 480 PSPLIB instances.<br/>
+      <a href="https://github.com/Kursat6155/strategic-program-planner"><b>strategic-program-planner</b></a> <a href="https://github.com/Kursat6155/strategic-program-planner/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/strategic-program-planner/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
     </td>
   </tr>
 </table>
 
----
+<table>
+  <tr>
+    <td valign="top" width="20%">Power systems</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/power-systems-notebooks"><b>power-systems-notebooks</b></a> <a href="https://github.com/Kursat6155/power-systems-notebooks/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/power-systems-notebooks/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>Load flow, short circuit, economic dispatch, reliability and N-1 screening from first principles, checked against pandapower. <a href="https://colab.research.google.com/github/Kursat6155/power-systems-notebooks/blob/main/notebooks/01_load_flow.ipynb">Run it in Colab</a>.</td>
+  </tr>
+  <tr>
+    <td valign="top" width="20%">Hydrogen</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/hydrogen-power-model"><b>hydrogen-power-model</b></a> <a href="https://github.com/Kursat6155/hydrogen-power-model/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/hydrogen-power-model/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>Electricity from hydrogen: electrolyser, storage, fuel cell, round-trip efficiency and cost. Inspired by my graduation project.</td>
+  </tr>
+  <tr>
+    <td valign="top" width="20%">Design under uncertainty</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/robust-energy-design"><b>robust-energy-design</b></a> <a href="https://github.com/Kursat6155/robust-energy-design/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/robust-energy-design/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>Robust sizing and measurement checking for a green hydrogen plant on real weather at three sites.</td>
+  </tr>
+  <tr>
+    <td valign="top" width="20%">Heat and cables</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/pde-lab"><b>pde-lab</b></a> <a href="https://github.com/Kursat6155/pde-lab/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/pde-lab/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>From a vibrating string to a buried power cable, tested on a heated sand box and 14 years of measured soil temperatures.</td>
+  </tr>
+  <tr>
+    <td valign="top" width="20%">AI evaluation</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/llm-engineering-eval"><b>llm-engineering-eval</b></a> <a href="https://github.com/Kursat6155/llm-engineering-eval/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/llm-engineering-eval/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>How well language models solve engineering problems, with dated and reproducible results.</td>
+  </tr>
+  <tr>
+    <td valign="top" width="20%">Decision support</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/mcda-university-admissions"><b>mcda-university-admissions</b></a> <a href="https://github.com/Kursat6155/mcda-university-admissions/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/mcda-university-admissions/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>Weighted sum, AHP, TOPSIS and sensitivity analysis: the method behind YKS Tercih Yap.</td>
+  </tr>
+  <tr>
+    <td valign="top" width="20%">Teaching</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/problem-of-the-week"><b>problem-of-the-week</b></a> <a href="https://github.com/Kursat6155/problem-of-the-week/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/problem-of-the-week/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>One short engineering problem a week with a machine-checked answer. <a href="https://kursat6155.github.io/problem-of-the-week/">Browse the archive</a>.</td>
+  </tr>
+</table>
 
-I publish open projects on energy, AI and applied mathematics, and a short engineering problem every week. **Follow me here on GitHub** if you want to see the next one.
+**Looking for a topic?** The [topic explorer](https://kursat6155.github.io/strategos-portfolio/) links 79 topics in energy, optimisation, risk and applied mathematics to a teaching page and tested code ([source](https://github.com/Kursat6155/strategos-portfolio)).
 
 ---
 
@@ -120,94 +118,58 @@ Founder of **Matematiğin Denizi**, an independent mathematics education brand d
 
 ---
 
-## Open source
+## Interactive engineering demos
+
+The same subjects as short challenges in your browser: free, no sign-up, with the method and its checks in each repository.
 
 <table>
   <tr>
-    <td valign="top" colspan="3">
-      <b>Start here:</b> <a href="https://github.com/Kursat6155/strategos-portfolio"><b>strategos-portfolio</b></a> · <a href="https://kursat6155.github.io/strategos-portfolio/"><b>open the topic explorer</b></a><br/>
-      One searchable map of six projects on energy systems, optimisation, risk and applied mathematics: 75 topics, each linked to a teaching page and tested code.<br/>
-      <a href="https://github.com/Kursat6155/strategos-portfolio/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/strategos-portfolio/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-      <img src="https://img.shields.io/github/v/release/Kursat6155/strategos-portfolio?color=E8803F" alt="Latest release" />
+    <td valign="top" width="25%">
+      <a href="https://kursat6155.github.io/fewer-lines-more-power/"><img src="https://raw.githubusercontent.com/Kursat6155/fewer-lines-more-power/main/docs/img/game.gif" alt="Lines of a power grid are switched off and the delivered power rises from 40 to 118 MW" width="100%" /></a><br/>
+      <b>Can fewer power lines deliver more?</b><br/>
+      <a href="https://kursat6155.github.io/fewer-lines-more-power/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/fewer-lines-more-power">Source</a>
+    </td>
+    <td valign="top" width="25%">
+      <a href="https://kursat6155.github.io/guard-the-grid/"><img src="https://raw.githubusercontent.com/Kursat6155/guard-the-grid/main/docs/img/game.gif" alt="False meter readings spread over a power grid while the alarm level stays the same" width="100%" /></a><br/>
+      <b>Can you stop a lie that no alarm can see?</b><br/>
+      <a href="https://kursat6155.github.io/guard-the-grid/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/guard-the-grid">Source</a>
+    </td>
+    <td valign="top" width="25%">
+      <a href="https://kursat6155.github.io/grid-operator-sim/"><img src="https://raw.githubusercontent.com/Kursat6155/grid-operator-sim/main/docs/img/game.gif" alt="Power grid game: one overloaded line trips, two more follow, and 307 MW of demand is cut" width="100%" /></a><br/>
+      <b>Can you keep the lights on?</b><br/>
+      <a href="https://kursat6155.github.io/grid-operator-sim/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/grid-operator-sim">Source</a>
+    </td>
+    <td valign="top" width="25%">
+      <a href="https://kursat6155.github.io/outguess-the-machine/"><img src="https://raw.githubusercontent.com/Kursat6155/outguess-the-machine/main/docs/img/game.gif" alt="Three gates of different value; the guard moves and the machine attacks" width="100%" /></a><br/>
+      <b>Can a machine predict you?</b><br/>
+      <a href="https://kursat6155.github.io/outguess-the-machine/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/outguess-the-machine">Source</a>
     </td>
   </tr>
   <tr>
-    <td valign="top" width="33%">
-      <a href="https://github.com/Kursat6155/hydrogen-power-model"><b>hydrogen-power-model</b></a><br/>
-      Transparent Python model of electricity from hydrogen: electrolyser, storage, PEM fuel cell, round-trip efficiency and LCOH. Inspired by my ITU graduation project.<br/>
-      <a href="https://github.com/Kursat6155/hydrogen-power-model/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/hydrogen-power-model/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-      <img src="https://img.shields.io/github/v/release/Kursat6155/hydrogen-power-model?color=E8803F" alt="Latest release" />
+    <td valign="top" width="25%">
+      <a href="https://kursat6155.github.io/lightest-bridge/"><img src="https://raw.githubusercontent.com/Kursat6155/lightest-bridge/main/docs/img/game.gif" alt="A truss is drawn bar by bar and compared with the proven lightest design" width="100%" /></a><br/>
+      <b>Can you draw the lightest bridge?</b><br/>
+      <a href="https://kursat6155.github.io/lightest-bridge/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/lightest-bridge">Source</a>
     </td>
-    <td valign="top" width="33%">
-      <a href="https://github.com/Kursat6155/mcda-university-admissions"><b>mcda-university-admissions</b></a><br/>
-      Open MCDA toolkit (weighted sum, AHP, TOPSIS, sensitivity) — the method behind YKS Tercih Yap, opened up.<br/>
-      <a href="https://github.com/Kursat6155/mcda-university-admissions/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/mcda-university-admissions/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-      <img src="https://img.shields.io/github/v/release/Kursat6155/mcda-university-admissions?color=E8803F" alt="Latest release" />
+    <td valign="top" width="25%">
+      <a href="https://kursat6155.github.io/draw-a-wind-tunnel/"><img src="https://raw.githubusercontent.com/Kursat6155/draw-a-wind-tunnel/main/docs/img/game.gif" alt="Vortices behind a round payload disappear when a tail is drawn behind it" width="100%" /></a><br/>
+      <b>Can you draw a shape with less drag?</b><br/>
+      <a href="https://kursat6155.github.io/draw-a-wind-tunnel/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/draw-a-wind-tunnel">Source</a>
     </td>
-    <td valign="top" width="33%">
-      <a href="https://github.com/Kursat6155/problem-of-the-week"><b>problem-of-the-week</b></a><br/>
-      Weekly engineering micro-problems with machine-checked solutions; archive at <a href="https://kursat6155.github.io/problem-of-the-week/">kursat6155.github.io/problem-of-the-week</a>.<br/>
-      <a href="https://github.com/Kursat6155/problem-of-the-week/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/problem-of-the-week/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-      <img src="https://img.shields.io/github/v/release/Kursat6155/problem-of-the-week?color=E8803F" alt="Latest release" />
+    <td valign="top" width="25%">
+      <a href="https://kursat6155.github.io/balance-the-shortest-pole/"><img src="https://raw.githubusercontent.com/Kursat6155/balance-the-shortest-pole/main/docs/img/game.gif" alt="A base moves left and right to keep a ball on a shrinking pole upright" width="100%" /></a><br/>
+      <b>How short a pole can you balance?</b><br/>
+      <a href="https://kursat6155.github.io/balance-the-shortest-pole/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/balance-the-shortest-pole">Source</a>
     </td>
-  </tr>
-  <tr>
-    <td valign="top" width="33%">
-      <a href="https://github.com/Kursat6155/power-systems-notebooks"><b>power-systems-notebooks</b></a><br/>
-      Newton–Raphson load flow, short circuit, economic dispatch and LOLE reliability from first principles; validated against pandapower on IEEE 9/14-bus. <a href="https://colab.research.google.com/github/Kursat6155/power-systems-notebooks/blob/main/notebooks/01_load_flow.ipynb">Run it in Colab</a>.<br/>
-      <a href="https://github.com/Kursat6155/power-systems-notebooks/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/power-systems-notebooks/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-      <img src="https://img.shields.io/github/v/release/Kursat6155/power-systems-notebooks?color=E8803F" alt="Latest release" />
-    </td>
-    <td valign="top" width="33%">
-      <a href="https://github.com/Kursat6155/llm-engineering-eval"><b>llm-engineering-eval</b></a><br/>
-      Reproducible harness measuring how LLMs solve engineering problems, with dated, honest results.<br/>
-      <a href="https://github.com/Kursat6155/llm-engineering-eval/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/llm-engineering-eval/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-      <img src="https://img.shields.io/github/v/release/Kursat6155/llm-engineering-eval?color=E8803F" alt="Latest release" />
-    </td>
-    <td valign="top" width="33%">
-      <a href="https://github.com/Kursat6155/microgrid-energy-manager"><b>microgrid-energy-manager</b></a><br/>
-      Tariff rules, rolling MILP optimisation and reinforcement learning compared on one microgrid and one test year, against a rigorous lower bound.<br/>
-      <a href="https://github.com/Kursat6155/microgrid-energy-manager/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/microgrid-energy-manager/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-      <img src="https://img.shields.io/github/v/release/Kursat6155/microgrid-energy-manager?color=E8803F" alt="Latest release" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="33%">
-      <a href="https://github.com/Kursat6155/strategic-program-planner"><b>strategic-program-planner</b></a><br/>
-      From critical path to risk-aware, resource-constrained schedules: Monte Carlo risk, exact and heuristic planning, validated on 480 PSPLIB instances.<br/>
-      <a href="https://github.com/Kursat6155/strategic-program-planner/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/strategic-program-planner/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-      <img src="https://img.shields.io/github/v/release/Kursat6155/strategic-program-planner?color=E8803F" alt="Latest release" />
-    </td>
-    <td valign="top" width="33%">
-      <a href="https://github.com/Kursat6155/robust-energy-design"><b>robust-energy-design</b></a><br/>
-      Uncertainty analysis, robust sizing and measurement checking for energy systems: a green hydrogen plant on real weather at three sites.<br/>
-      <a href="https://github.com/Kursat6155/robust-energy-design/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/robust-energy-design/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-      <img src="https://img.shields.io/github/v/release/Kursat6155/robust-energy-design?color=E8803F" alt="Latest release" />
-    </td>
-    <td valign="top" width="33%">
-      <a href="https://github.com/Kursat6155/energy-supply-routes"><b>energy-supply-routes</b></a><br/>
-      Where crude oil and LNG flows go when a chokepoint closes: open-data sea routes, disruption models tested on 2026, and reserve hub location.<br/>
-      <a href="https://github.com/Kursat6155/energy-supply-routes/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/energy-supply-routes/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-      <img src="https://img.shields.io/github/v/release/Kursat6155/energy-supply-routes?color=E8803F" alt="Latest release" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" colspan="3">
-      <a href="https://github.com/Kursat6155/grid-operator-sim"><b>grid-operator-sim</b></a> · <a href="https://kursat6155.github.io/grid-operator-sim/"><b>▶ play the browser game</b></a><br/>
-      What it takes to keep a power grid alive: frequency, adequacy, cascading failures and operator decisions on open data, checked against the 9 August 2019 GB event. The game "Keep the Lights On" runs on the same equations.<br/>
-      <a href="https://github.com/Kursat6155/grid-operator-sim/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/grid-operator-sim/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-      <img src="https://img.shields.io/github/v/release/Kursat6155/grid-operator-sim?color=E8803F" alt="Latest release" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" colspan="3">
-      <a href="https://github.com/Kursat6155/pde-lab"><b>pde-lab</b></a><br/>
-      Partial differential equations from a vibrating string to a buried power cable: solvers checked against exact solutions, then tested on a heated sand box and 14 years of measured soil temperatures.<br/>
-      <a href="https://github.com/Kursat6155/pde-lab/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/pde-lab/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-      <img src="https://img.shields.io/github/v/release/Kursat6155/pde-lab?label=release&color=E8803F" alt="Latest release" />
+    <td valign="top" width="25%">
+      <a href="https://kursat6155.github.io/simulations-that-lie/"><img src="https://raw.githubusercontent.com/Kursat6155/simulations-that-lie/main/docs/img/game.gif" alt="Two pendulums swing side by side; an instrument shows that one has the wrong period" width="100%" /></a><br/>
+      <b>Can you spot the wrong physics?</b><br/>
+      <a href="https://kursat6155.github.io/simulations-that-lie/"><b>▶ Try it</b></a> · <a href="https://github.com/Kursat6155/simulations-that-lie">Source</a>
     </td>
   </tr>
 </table>
+
+More live simulations, 48 in all, are on my free science site [**Eigenarium**](https://eigenarium.com/en/).
 
 ---
 
