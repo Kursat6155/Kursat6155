@@ -55,6 +55,10 @@ Open code with tests, stated assumptions and results you can reproduce.
 
 <table>
   <tr>
+    <td valign="top" width="20%">Smart meter data</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/household-peak-demand"><b>household-peak-demand</b></a> <a href="https://github.com/Kursat6155/household-peak-demand/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/household-peak-demand/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>How many homes does it take to smooth an electricity peak? Measured on 3,676 London smart meters. <a href="https://kursat6155.github.io/household-peak-demand/">Run the live simulation</a>.</td>
+  </tr>
+  <tr>
     <td valign="top" width="20%">Energy security</td>
     <td valign="top"><a href="https://github.com/Kursat6155/energy-supply-routes"><b>energy-supply-routes</b></a> <a href="https://github.com/Kursat6155/energy-supply-routes/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/energy-supply-routes/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>Where oil and LNG go when a strait closes: open-data sea routes tested on the 2026 disruption of the Strait of Hormuz, including what the model misses.</td>
   </tr>
