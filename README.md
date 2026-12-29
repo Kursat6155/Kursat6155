@@ -55,6 +55,10 @@ Open code with tests, stated assumptions and results you can reproduce.
 
 <table>
   <tr>
+    <td valign="top" width="20%">Electric car charging</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/ev-garage-limit"><b>ev-garage-limit</b></a> <a href="https://github.com/Kursat6155/ev-garage-limit/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/ev-garage-limit/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>How much grid does a garage full of electric cars need? 34,499 real charging sessions from 12 garages replayed. In one of them, a 24 kW cable serves all 21 cars if the garage knows when each one leaves. <a href="https://kursat6155.github.io/ev-garage-limit/">Run the live simulation</a>.</td>
+  </tr>
+  <tr>
     <td valign="top" width="20%">Rooftop solar</td>
     <td valign="top"><a href="https://github.com/Kursat6155/street-solar-limit"><b>street-solar-limit</b></a> <a href="https://github.com/Kursat6155/street-solar-limit/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/street-solar-limit/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>How many solar roofs can one street take? Seven can be too many, fifty-one can be fine. Three-phase power flow checked against OpenDSS. <a href="https://kursat6155.github.io/street-solar-limit/">Run the live simulation</a>.</td>
   </tr>
