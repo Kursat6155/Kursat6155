@@ -63,6 +63,10 @@ Open code with tests, stated assumptions and results you can reproduce.
     <td valign="top"><a href="https://github.com/Kursat6155/street-solar-limit"><b>street-solar-limit</b></a> <a href="https://github.com/Kursat6155/street-solar-limit/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/street-solar-limit/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>How many solar roofs can one street take? Seven can be too many, fifty-one can be fine. Over a whole year, inverters that trim themselves lose 1.5 % at 245 V where refusing roofs loses 29 %. Three-phase power flow checked against OpenDSS. <a href="https://kursat6155.github.io/street-solar-limit/">Run the live simulation</a>.</td>
   </tr>
   <tr>
+    <td valign="top" width="20%">Fast charging</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/fast-charge-limit"><b>fast-charge-limit</b></a> <a href="https://github.com/Kursat6155/fast-charge-limit/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/fast-charge-limit/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>Why does charging slow down? Not at 80 %, but from about 9 %, and mostly because of the cell, not the charger. A full lithium-ion cell model that runs in the browser, checked against PyBaMM. <a href="https://kursat6155.github.io/fast-charge-limit/">Run the live simulation</a>.</td>
+  </tr>
+  <tr>
     <td valign="top" width="20%">Battery state of charge</td>
     <td valign="top"><a href="https://github.com/Kursat6155/battery-fuel-gauge"><b>battery-fuel-gauge</b></a> <a href="https://github.com/Kursat6155/battery-fuel-gauge/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/battery-fuel-gauge/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>Does a battery gauge know how wrong it is? Kalman filters tested on a Tesla Model 3 cell down to -10 °C. <a href="https://kursat6155.github.io/battery-fuel-gauge/">Run the live simulation</a>.</td>
   </tr>
