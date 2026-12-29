@@ -60,7 +60,7 @@ Open code with tests, stated assumptions and results you can reproduce.
   </tr>
   <tr>
     <td valign="top" width="20%">Rooftop solar</td>
-    <td valign="top"><a href="https://github.com/Kursat6155/street-solar-limit"><b>street-solar-limit</b></a> <a href="https://github.com/Kursat6155/street-solar-limit/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/street-solar-limit/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>How many solar roofs can one street take? Seven can be too many, fifty-one can be fine. Three-phase power flow checked against OpenDSS. <a href="https://kursat6155.github.io/street-solar-limit/">Run the live simulation</a>.</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/street-solar-limit"><b>street-solar-limit</b></a> <a href="https://github.com/Kursat6155/street-solar-limit/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/street-solar-limit/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>How many solar roofs can one street take? Seven can be too many, fifty-one can be fine. Over a whole year, inverters that trim themselves lose 1.5 % at 245 V where refusing roofs loses 29 %. Three-phase power flow checked against OpenDSS. <a href="https://kursat6155.github.io/street-solar-limit/">Run the live simulation</a>.</td>
   </tr>
   <tr>
     <td valign="top" width="20%">Battery state of charge</td>
