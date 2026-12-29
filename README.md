@@ -67,6 +67,10 @@ Open code with tests, stated assumptions and results you can reproduce.
     <td valign="top"><a href="https://github.com/Kursat6155/street-solar-limit"><b>street-solar-limit</b></a> <a href="https://github.com/Kursat6155/street-solar-limit/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/street-solar-limit/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>How many solar roofs can one street take? Seven can be too many, fifty-one can be fine. Over a whole year, inverters that trim themselves lose 1.5 % at 245 V where refusing roofs loses 29 %. Three-phase power flow checked against OpenDSS. <a href="https://kursat6155.github.io/street-solar-limit/">Run the live simulation</a>.</td>
   </tr>
   <tr>
+    <td valign="top" width="20%">Inverter power quality</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/inverter-harmonics"><b>inverter-harmonics</b></a> <a href="https://github.com/Kursat6155/inverter-harmonics/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/inverter-harmonics/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>How clean is solar power? In this open-loop model most of the distortion comes from a 2 µs pause between switches, not from the fast switching. With eight inverters side by side the filter itself can push one harmonic past its limit; a small resistor fixes it. <a href="https://kursat6155.github.io/inverter-harmonics/">Run the live simulation</a>.</td>
+  </tr>
+  <tr>
     <td valign="top" width="20%">Fast charging</td>
     <td valign="top"><a href="https://github.com/Kursat6155/fast-charge-limit"><b>fast-charge-limit</b></a> <a href="https://github.com/Kursat6155/fast-charge-limit/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/fast-charge-limit/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>Why does charging slow down? Not at 80 %, but from about 9 %, and mostly because of the cell, not the charger. A full lithium-ion cell model that runs in the browser, checked against PyBaMM. <a href="https://kursat6155.github.io/fast-charge-limit/">Run the live simulation</a>.</td>
   </tr>
