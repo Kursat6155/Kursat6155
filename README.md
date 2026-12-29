@@ -56,7 +56,7 @@ Open code with tests, stated assumptions and results you can reproduce.
 <table>
   <tr>
     <td valign="top" width="20%">Electric car charging</td>
-    <td valign="top"><a href="https://github.com/Kursat6155/ev-garage-limit"><b>ev-garage-limit</b></a> <a href="https://github.com/Kursat6155/ev-garage-limit/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/ev-garage-limit/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>How much grid does a garage full of electric cars need? 34,499 real charging sessions from 12 garages replayed. In one of them, a 24 kW cable serves all 21 cars if the garage knows when each one leaves. <a href="https://kursat6155.github.io/ev-garage-limit/">Run the live simulation</a>.</td>
+    <td valign="top"><a href="https://github.com/Kursat6155/ev-garage-limit"><b>ev-garage-limit</b></a> <a href="https://github.com/Kursat6155/ev-garage-limit/actions/workflows/ci.yml"><img src="https://github.com/Kursat6155/ev-garage-limit/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br/>How much grid does a garage full of electric cars need? 34,499 real charging sessions from 12 garages replayed. In one of them, a 24 kW cable serves all 21 cars if the garage knows when each one leaves. Behind a building of 40 homes, about 13 % above the building's own peak is enough. <a href="https://kursat6155.github.io/ev-garage-limit/">Run the live simulation</a>.</td>
   </tr>
   <tr>
     <td valign="top" width="20%">Rooftop solar</td>
